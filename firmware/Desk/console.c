@@ -1,5 +1,6 @@
 #include "console.h"
 #include <stdio.h>
+#include "format.h"
 #include <string.h>
 #include <math.h>
 
@@ -60,12 +61,12 @@ size_t desk_status(const desk *s, uint32_t now, char *output, size_t capacity)
     char angle[24], norm[24];
     if (s->angle_valid && isfinite(s->angle) && s->angle>=0 && s->angle<=180) {
         unsigned millideg=(unsigned)(s->angle*1000+.5f);
-        snprintf(angle,sizeof angle,"%u.%03u",millideg/1000,millideg%1000);
+        desk_format(angle,sizeof angle,"%u.%03u",millideg/1000,millideg%1000);
     } else strcpy(angle,"invalid");
     if (isfinite(s->norm) && s->norm>=0 && s->norm<4294967.0f)
-        snprintf(norm,sizeof norm,"%u",(unsigned)(s->norm*1000+.5f));
+        desk_format(norm,sizeof norm,"%u",(unsigned)(s->norm*1000+.5f));
     else strcpy(norm,"invalid");
-    int n=snprintf(output,capacity,
+    int n=desk_format(output,capacity,
         "STATUS t=%lu mode=%s pir=%u pir_valid=%u raw=%u avg=%lu.%lu light_valid=%u "
         "dark=%u angle=%s imu_valid=%u norm_mg=%s need_light=%u tilt=%u fault=%u\r\n",
         (unsigned long)now,desk_mode_name(s->mode),s->pir,s->pir_health.valid,s->raw,

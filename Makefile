@@ -1,9 +1,9 @@
-IMAGE ?= stm32c0-wokwi-build:local
+IMAGE ?= desklight-build:lab4
 
 .PHONY: image build clean test coverage sanitize
 
 image:
-	docker build -t $(IMAGE) docker
+	docker build -f docker/Dockerfile.lab4 -t $(IMAGE) docker
 
 build: image
 	python3 tools/build_id.py

@@ -23,6 +23,7 @@
 /* USER CODE BEGIN Includes */
 #include "board.h"
 #include "measure.h"
+#include "rtos_support.h"
 
 #include <stdio.h>
 
@@ -110,7 +111,13 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
+#ifdef DESKLIGHT_OS_BENCH
+  extern void os_bench_start(void);
+  os_bench_start();
+#else
   board_begin();
+  rtos_start();
+#endif
 
   /* USER CODE END 2 */
 

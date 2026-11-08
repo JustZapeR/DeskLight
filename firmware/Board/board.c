@@ -4,7 +4,12 @@
 #include "../Desk/worklog.h"
 #include "measure.h"
 #include "build_id.h"
+#include "FreeRTOS.h"
+#include "task.h"
+#include "queue.h"
+#include "rtos_support.h"
 #include <stdio.h>
+#include "../Desk/format.h"
 #include <string.h>
 
 extern I2C_HandleTypeDef hi2c1;
@@ -14,7 +19,13 @@ static desk_console console;
 static desk_led led;
 static uint8_t tx[2048], rx[128];
 static uint32_t rx_time[128];
-static unsigned tx_head, tx_tail;
+static volatile unsigned tx_head, tx_tail;
+static TaskHandle_t desk_task;
+static TaskHandle_t work_task;
+static volatile bool export_active;
+static QueueHandle_t work_queue;
+static uint32_t work_dropped;
+static void output_wait(const char *text);
 static volatile unsigned rx_head, rx_tail;
 static volatile bool rx_overflow;
 static volatile uint32_t rx_dropped, uart_overrun, event_us, event_coalesced;
@@ -38,13 +49,25 @@ static bool adc_ready, imu_ready, started;
 static bool forced_imu, forced_adc, paused_imu, paused_adc;
 static unsigned previous_flags;
 
-static void emit(const char *text)
+static bool try_emit(const char *text,unsigned reserve)
 {
     size_t n=strlen(text);
-    if (n >= sizeof tx - ((tx_head-tx_tail)&2047u)) { tx_dropped++; return; }
-    while(*text) { tx[tx_head]=*text++; tx_head=(tx_head+1)&2047u; }
+    uint32_t saved=__get_PRIMASK(); __disable_irq();
+    if(n+reserve>=sizeof tx-((tx_head-tx_tail)&2047u)) {
+        if(!reserve)tx_dropped++;
+        __set_PRIMASK(saved);return false;
+    }
+    while(*text) { tx[tx_head]=*text++;tx_head=(tx_head+1)&2047u; }
     unsigned used=(tx_head-tx_tail)&2047u;
-    if(used>tx_peak) tx_peak=used;
+    if(used>tx_peak)tx_peak=used;
+    SET_BIT(USART2->CR1,USART_CR1_TXEIE_TXFNFIE);
+    __set_PRIMASK(saved);return true;
+}
+static void emit(const char *text) { (void)try_emit(text,0); }
+static void output_wait(const char *text)
+{
+    /* Keep room for a desk reply+STATUS burst and its <=200 ms wire budget. */
+    while(!try_emit(text,512))vTaskDelay(1);
 }
 
 void USART2_IRQHandler(void)
@@ -57,6 +80,10 @@ void USART2_IRQHandler(void)
     }
     if(USART2->ISR & USART_ISR_ORE) uart_overrun++;
     USART2->ICR=USART_ICR_ORECF;
+    if((USART2->CR1 & USART_CR1_TXEIE_TXFNFIE) && (USART2->ISR & USART_ISR_TXE_TXFNF)) {
+        if(tx_tail!=tx_head){USART2->TDR=tx[tx_tail];tx_tail=(tx_tail+1)&2047u;}
+        else CLEAR_BIT(USART2->CR1,USART_CR1_TXEIE_TXFNFIE);
+    }
 }
 
 void EXTI0_1_IRQHandler(void)
@@ -65,6 +92,7 @@ void EXTI0_1_IRQHandler(void)
         EXTI->RPR1=1u;
         if(event_pending) event_coalesced++;
         else { event_us=measure_us(); event_pending=true; }
+        if(export_active)rtos_capture_preemption(work_task);
     }
 }
 
@@ -104,39 +132,46 @@ static void account(uint32_t now)
 }
 static void checkpoint(void)
 {
-    uint32_t began=measure_us();
-    account(HAL_GetTick());
+    uint32_t began=measure_us(),epoch=metric_epoch;
+    work_totals copy;
+    taskENTER_CRITICAL();copy=totals;taskEXIT_CRITICAL();
     GPIOA->BSRR=GPIO_PIN_7;
-    bool ok=worklog_save(&journal,&totals);
+    bool ok=worklog_save(&journal,&copy);
     GPIOA->BSRR=(uint32_t)GPIO_PIN_7<<16;
     uint32_t elapsed=measure_us()-began;
-    measure_add(&meter[M_FLASH],elapsed);
+    taskENTER_CRITICAL();
+    if(epoch==metric_epoch)measure_add(&meter[M_FLASH],elapsed);
+    taskEXIT_CRITICAL();
     char text[160];
-    snprintf(text,sizeof text,"SAVE t_us=%lu result=%s seq=%lu elapsed_us=%lu hal_error=%lu\r\n",
+    desk_format(text,sizeof text,"SAVE t_us=%lu result=%s seq=%lu elapsed_us=%lu hal_error=%lu\r\n",
         (unsigned long)began,ok ? "OK" : "ERROR",(unsigned long)journal.sequence,
         (unsigned long)elapsed,(unsigned long)HAL_FLASH_GetError()); emit(text);
 }
 static void metrics_reset(void)
 {
+    taskENTER_CRITICAL();
     memset(meter,0,sizeof meter); periodic_flash_sum=0; metric_epoch=measure_us();
     meter[M_PIR].due=metric_epoch+20000;
     meter[M_ADC].due=meter[M_IMU].due=metric_epoch+sensor_period;
     rx_dropped=uart_overrun=event_coalesced=tx_dropped=rx_peak=tx_peak=0;
+    taskEXIT_CRITICAL();
 }
 static void metrics_print(void)
 {
     emit("BUILD " DESKLIGHT_BUILD_ID "\r\n");
+    task_meter snapshot[10];
+    taskENTER_CRITICAL();memcpy(snapshot,meter,sizeof snapshot);taskEXIT_CRITICAL();
     char text[256];
     for(unsigned i=0;i<10;i++) {
-        task_meter *m=&meter[i];
-        snprintf(text,sizeof text,"STAT name=%s n=%lu min_us=%lu avg_us=%lu max_us=%lu jitter_min=%ld jitter_max=%ld skipped=%lu deadline=%lu\r\n",
+        task_meter *m=&snapshot[i];
+        desk_format(text,sizeof text,"STAT name=%s n=%lu min_us=%lu avg_us=%lu max_us=%lu jitter_min=%ld jitter_max=%ld skipped=%lu deadline=%lu\r\n",
             meter_names[i],(unsigned long)m->n,(unsigned long)m->min,
             (unsigned long)(m->n ? m->sum/m->n : 0),(unsigned long)m->max,
             (long)m->jitter_min,(long)m->jitter_max,(unsigned long)m->missed,(unsigned long)m->deadline_misses);
-        emit(text);
+        output_wait(text);
     }
     uint32_t window=measure_us()-metric_epoch;
-    snprintf(text,sizeof text,"LOAD t_us=%lu window_us=%lu task_permille=unavailable awake_pct=100 stack_used=%lu stack_reserve=4096 heap_sbrk=%lu rx_drop=%lu ore=%lu tx_drop=%lu rx_peak=%lu tx_peak=%lu coalesced=%lu\r\n",
+    desk_format(text,sizeof text,"LOAD t_us=%lu window_us=%lu task_permille=unavailable awake_pct=100 stack_used=%lu stack_reserve=768 heap_sbrk=%lu rx_drop=%lu ore=%lu tx_drop=%lu rx_peak=%lu tx_peak=%lu coalesced=%lu\r\n",
         (unsigned long)measure_us(),(unsigned long)window,
         (unsigned long)measure_stack_used(),(unsigned long)desk_heap_bytes(),
         (unsigned long)rx_dropped,(unsigned long)uart_overrun,(unsigned long)tx_dropped,
@@ -144,26 +179,34 @@ static void metrics_print(void)
 }
 static bool send_block(const char *text)
 {
-    return HAL_UART_Transmit(&huart2,(uint8_t *)text,(uint16_t)strlen(text),100)==HAL_OK;
+    output_wait(text); return true;
 }
-static void export_history(void)
+/* Keep the worker-only snapshot out of the shared command dispatcher's frame. */
+__attribute__((noinline)) static void export_history(void)
 {
-    uint32_t began=measure_us(); unsigned bytes=0, sent=0;
-    GPIOA->BSRR=GPIO_PIN_7;
-    while(tx_tail!=tx_head) {
-        if(USART2->ISR & USART_ISR_TXE_TXFNF) { USART2->TDR=tx[tx_tail]; tx_tail=(tx_tail+1)&2047u; }
-    }
+    uint32_t began=measure_us(),epoch=metric_epoch; unsigned bytes=0, sent=0;
+    history_row copy[64];unsigned count;
+    taskENTER_CRITICAL();
+    count=history_count;
+    for(unsigned n=0;n<count;n++)copy[n]=history[(history_head+64-count+n)%64];
+    taskEXIT_CRITICAL();
+    export_active=true;GPIOA->BSRR=GPIO_PIN_7;
     char text[160];
-    for(unsigned n=0;n<history_count;n++) {
-        const history_row *h=&history[(history_head+64-history_count+n)%64];
-        snprintf(text,sizeof text,"WORK second_ms=%lu active_ms=%lu dim_work_ms=%lu avg_adc=%u angle_tenth=%u unit=relative_not_lux\r\n",
+    for(unsigned n=0;n<count;n++) {
+        const history_row *h=&copy[n];
+        desk_format(text,sizeof text,"WORK second_ms=%lu active_ms=%lu dim_work_ms=%lu avg_adc=%u angle_tenth=%u unit=relative_not_lux\r\n",
             (unsigned long)h->ms,(unsigned long)h->active_ms,(unsigned long)h->dim_ms,h->avg,h->angle10);
         if(!send_block(text)) break;
         sent++; bytes+=(unsigned)strlen(text);
     }
+    while(tx_tail!=tx_head || !(USART2->ISR & USART_ISR_TC))vTaskDelay(1);
+    export_active=false;
     GPIOA->BSRR=(uint32_t)GPIO_PIN_7<<16;
-    uint32_t elapsed=measure_us()-began; measure_add(&meter[M_EXPORT],elapsed);
-    snprintf(text,sizeof text,"EXPORT t_us=%lu rows=%u bytes=%u elapsed_us=%lu end_us=%lu\r\n",
+    uint32_t elapsed=measure_us()-began;
+    taskENTER_CRITICAL();
+    if(epoch==metric_epoch)measure_add(&meter[M_EXPORT],elapsed);
+    taskEXIT_CRITICAL();
+    desk_format(text,sizeof text,"EXPORT t_us=%lu rows=%u bytes=%u elapsed_us=%lu end_us=%lu\r\n",
         (unsigned long)began,sent,bytes,(unsigned long)elapsed,(unsigned long)measure_us()); emit(text);
 }
 
@@ -296,13 +339,13 @@ static void capture_sample(uint32_t now)
     if(result==IO_OK) result=imu_read(&imu,&sample,bytes);
     char text[256],hex[43];
     if(result==IO_OK) {
-        for(unsigned i=0;i<14;++i) snprintf(hex+i*3,4,"%02X ",bytes[i]);
-        snprintf(text,sizeof text,
+        for(unsigned i=0;i<14;++i) desk_format(hex+i*3,4,"%02X ",bytes[i]);
+        desk_format(text,sizeof text,
             "SAMPLE t=%lu id=%02X bytes=%sax_mg=%d ay_mg=%d az_mg=%d gx_mdps=%d temp_mC=%d\r\n",
             (unsigned long)now,id,hex,(int)(sample.acceleration[0]*1000),
             (int)(sample.acceleration[1]*1000),(int)(sample.acceleration[2]*1000),
             (int)(sample.rate[0]*1000),(int)(sample.temperature*1000));
-    } else snprintf(text,sizeof text,"SAMPLE t=%lu result=%s\r\n",(unsigned long)now,io_name(result));
+    } else desk_format(text,sizeof text,"SAMPLE t=%lu result=%s\r\n",(unsigned long)now,io_name(result));
     emit(text);
 }
 
@@ -316,16 +359,18 @@ static void command(desk_command cmd,uint32_t now)
         unsigned blank_bytes=0;
         const volatile uint8_t *p=(const volatile uint8_t *)(0x08007000u+page*2048u);
         for(unsigned i=0;i<2048;i++) blank_bytes+=p[i]==255;
-        snprintf(text,sizeof text,"ERASE page=%u result=%s ff_bytes=%u sr=%08lX\r\n",
+        desk_format(text,sizeof text,"ERASE page=%u result=%s ff_bytes=%u sr=%08lX\r\n",
             page+14,ok ? "OK" : "ERROR",blank_bytes,(unsigned long)FLASH->SR);
         emit(text); return;
     }
-    case CMD_STATS: metrics_print(); return;
+    case CMD_STATS:
+        metrics_print(); rtos_report(output_wait);
+        desk_format(text,sizeof text,"WORKQ capacity=4 dropped=%lu\r\n",(unsigned long)work_dropped);output_wait(text);return;
     case CMD_METRICS_RESET: metrics_reset(); emit("METRICS reset\r\n"); return;
     case CMD_HISTORY: export_history(); return;
     case CMD_SAVE: checkpoint(); return;
     case CMD_JOURNAL:
-        snprintf(text,sizeof text,"JOURNAL seq=%lu valid=%lu damaged=%lu active_ms=%lu dim_ms=%lu\r\n",
+        desk_format(text,sizeof text,"JOURNAL seq=%lu valid=%lu damaged=%lu active_ms=%lu dim_ms=%lu\r\n",
             (unsigned long)journal.sequence,(unsigned long)journal.accepted,(unsigned long)journal.damaged,
             (unsigned long)journal.totals.active_ms,(unsigned long)journal.totals.dim_work_ms);
         emit(text); return;
@@ -335,7 +380,7 @@ static void command(desk_command cmd,uint32_t now)
     case CMD_NACK: {
         uint8_t byte=0;
         io_result result=bus_read(&hi2c1,0x69,0x75,&byte,1);
-        snprintf(text,sizeof text,"PROBE t=%lu address=69 result=%s\r\n",(unsigned long)now,io_name(result));
+        desk_format(text,sizeof text,"PROBE t=%lu address=69 result=%s\r\n",(unsigned long)now,io_name(result));
         emit(text); return;
     }
     case CMD_IMU_OFF: forced_imu=true; break;
@@ -347,10 +392,10 @@ static void command(desk_command cmd,uint32_t now)
     case CMD_ADC_PAUSE: paused_adc=true; break;
     case CMD_ADC_RESUME: paused_adc=false; break;
     default:
-        snprintf(text,sizeof text,"REPLY t=%lu %s\r\n",(unsigned long)now,console_apply(&state,cmd,now));
+        desk_format(text,sizeof text,"REPLY t=%lu %s\r\n",(unsigned long)now,console_apply(&state,cmd,now));
         emit(text); status(now); return;
     }
-    snprintf(text,sizeof text,"DIAGNOSTIC t=%lu forced_imu=%u forced_adc=%u paused_imu=%u paused_adc=%u\r\n",
+    desk_format(text,sizeof text,"DIAGNOSTIC t=%lu forced_imu=%u forced_adc=%u paused_imu=%u paused_adc=%u\r\n",
         (unsigned long)now,forced_imu,forced_adc,paused_imu,paused_adc);
     emit(text);
 }
@@ -361,8 +406,9 @@ void board_begin(void)
     GPIO_InitTypeDef pin={0};
     pin.Pin=PIR_PIN; pin.Mode=GPIO_MODE_IT_RISING; pin.Pull=GPIO_PULLDOWN;
     HAL_GPIO_Init(PIR_PORT,&pin);
-    HAL_NVIC_SetPriority(EXTI0_1_IRQn,1,0); HAL_NVIC_EnableIRQ(EXTI0_1_IRQn);
-    pin.Pin=ADC_MARK_PIN|GPIO_PIN_1|GPIO_PIN_6|GPIO_PIN_7; pin.Mode=GPIO_MODE_OUTPUT_PP; pin.Pull=GPIO_NOPULL;
+    /* Conservative CM0 IRQ policy: API callers cannot preempt kernel IRQs. */
+    HAL_NVIC_SetPriority(EXTI0_1_IRQn,3,0); HAL_NVIC_EnableIRQ(EXTI0_1_IRQn);
+    pin.Pin=ADC_MARK_PIN|GPIO_PIN_1|GPIO_PIN_6|GPIO_PIN_7|GPIO_PIN_8|GPIO_PIN_9; pin.Mode=GPIO_MODE_OUTPUT_PP; pin.Pull=GPIO_NOPULL;
     HAL_GPIO_Init(ADC_MARK_PORT,&pin);
     HAL_GPIO_WritePin(Led_GPIO_Port,Led_Pin,GPIO_PIN_RESET);
     adc_ready=setup_adc();
@@ -373,17 +419,20 @@ void board_begin(void)
     worklog_open(&journal,store); totals=journal.totals;
     metrics_reset();
     SET_BIT(USART2->CR1,USART_CR1_RXNEIE_RXFNEIE);
-    HAL_NVIC_SetPriority(USART2_IRQn,1,0); HAL_NVIC_EnableIRQ(USART2_IRQn);
-    emit("DeskLight ready " DESKLIGHT_BUILD_ID " timer=SysTick_1ms cpu=48MHz\r\n"); status(now);
+    HAL_NVIC_SetPriority(USART2_IRQn,3,0); HAL_NVIC_EnableIRQ(USART2_IRQn);
+#if configTICK_RATE_HZ == 1000
+    emit("DeskLight ready " DESKLIGHT_BUILD_ID " timer=SysTick_1ms cpu=48MHz os=FreeRTOS11.1.0\r\n");
+#else
+    emit("DeskLight ready " DESKLIGHT_BUILD_ID " timer=SysTick_10ms cpu=48MHz os=FreeRTOS11.1.0\r\n");
+#endif
+    status(now);
     previous_flags=flags();
 }
 
 void board_step(void)
 {
     uint32_t loop_began=measure_us(), began;
-    if(tx_tail!=tx_head && (USART2->ISR & USART_ISR_TXE_TXFNF)) {
-        USART2->TDR=tx[tx_tail]; tx_tail=(tx_tail+1)&2047u;
-    }
+
     if(rx_overflow) {
         uint32_t saved=__get_PRIMASK(); __disable_irq();
         rx_tail=rx_head; rx_overflow=false;
@@ -399,13 +448,15 @@ void board_step(void)
         if(cmd!=CMD_NONE) {
             began=measure_us();
             uint32_t delay=began-received;
-            command(cmd,HAL_GetTick());
+            if(cmd==CMD_HISTORY || cmd==CMD_SAVE || cmd==CMD_FLASH_CHECK || cmd==CMD_STATS || cmd==CMD_JOURNAL) {
+                if(xQueueSend(work_queue,&cmd,0)!=pdPASS){work_dropped++;emit("BUSY work_queue\r\n");}
+            } else command(cmd,HAL_GetTick());
             if(cmd!=CMD_METRICS_RESET && cmd!=CMD_FAST && cmd!=CMD_NORMAL) {
                 uint32_t duration=measure_us()-began;
                 measure_add(&meter[M_COMMAND],duration);
                 if(cmd!=CMD_HISTORY && cmd!=CMD_SAVE && delay+duration>200000) meter[M_COMMAND].deadline_misses++;
                 char text[128];
-                snprintf(text,sizeof text,"COMMAND kind=%u received_us=%lu begin_us=%lu enqueue_done_us=%lu\r\n",
+                desk_format(text,sizeof text,"COMMAND kind=%u received_us=%lu begin_us=%lu enqueue_done_us=%lu\r\n",
                     (unsigned)cmd,(unsigned long)received,(unsigned long)began,(unsigned long)measure_us()); emit(text);
             }
             break;
@@ -418,7 +469,7 @@ void board_step(void)
         io_result result=imu_start(&imu,&id);
         imu_ready=result==IO_OK; started=true; init_due=HAL_GetTick();
         char text[128];
-        snprintf(text,sizeof text,"SELFTEST device=MPU6050 result=%s address=68 id=%02X\r\n",io_name(result),id);
+        desk_format(text,sizeof text,"SELFTEST device=MPU6050 result=%s address=68 id=%02X\r\n",io_name(result),id);
         emit(text);
         emit(adc_ready ? "SELFTEST device=LDR result=ADC_READY\r\n" : "SELFTEST device=LDR result=ERROR\r\n");
         emit("SELFTEST device=PIR result=GPIO_READABLE\r\n");
@@ -435,7 +486,7 @@ void board_step(void)
             if(delay>100000) meter[M_REACTION].deadline_misses++;
             GPIOA->ODR^=GPIO_PIN_1;
             char text[128];
-            snprintf(text,sizeof text,"EVENT edge_us=%lu react_us=%lu delay_us=%lu\r\n",
+            desk_format(text,sizeof text,"EVENT edge_us=%lu react_us=%lu delay_us=%lu\r\n",
                 (unsigned long)edge,(unsigned long)reacted,(unsigned long)delay); emit(text);
         }
         measure_add(&meter[M_PIR],measure_us()-began);
@@ -483,7 +534,38 @@ void board_step(void)
     }
     measure_add(&meter[M_CONTROL],measure_us()-began);
     if((uint32_t)(now-save_due)>=60000) {
-        save_due=now; began=measure_us(); checkpoint(); periodic_flash_sum+=measure_us()-began;
+        save_due=now;desk_command cmd=CMD_SAVE;
+        if(xQueueSend(work_queue,&cmd,0)!=pdPASS)work_dropped++;
     }
     measure_add(&meter[M_LOOP],measure_us()-loop_began);
+}
+
+static void desk_run(void *arg)
+{
+    (void)arg;
+    /* ISR only captures inputs; bounded one-tick task wake avoids notification
+     * ready-list transitions while preserving all product periods/deadlines. */
+    for(;;){board_step();vTaskDelay(1);}
+}
+static void work_run(void *arg)
+{
+    (void)arg;desk_command cmd;
+    for(;;){
+        if(xQueueReceive(work_queue,&cmd,portMAX_DELAY)==pdPASS)command(cmd,HAL_GetTick());
+    }
+}
+void rtos_start(void)
+{
+    static StaticTask_t desk_tcb,work_tcb;
+    static StackType_t desk_stack[512],work_stack[640];
+    static StaticQueue_t queue_tcb;static uint8_t queue_bytes[4*sizeof(desk_command)];
+    work_queue=xQueueCreateStatic(4,sizeof(desk_command),queue_bytes,&queue_tcb);
+    configASSERT(work_queue);
+    /* Initialize and measure the real heap_4 allocator once. Runtime product
+     * objects remain static; the released byte establishes valid free/min APIs. */
+    void *probe=pvPortMalloc(1);configASSERT(probe);vPortFree(probe);
+    desk_task=xTaskCreateStatic(desk_run,"desk",512,NULL,3,desk_stack,&desk_tcb);
+    configASSERT(desk_task);
+    work_task=xTaskCreateStatic(work_run,"work",640,NULL,1,work_stack,&work_tcb);configASSERT(work_task);
+    rtos_running=1;vTaskStartScheduler();rtos_assert(__LINE__);
 }

@@ -1,7 +1,7 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
+firmware = "docs/firmware/lab4/firmware.hex"
+elf = "docs/firmware/lab4/firmware.elf"
 
-rfc2217ServerPort = 42731
-# gdbServerPort = 42732  # enable only for a bounded debug experiment
+rfc2217ServerPort = 48441
+# gdbServerPort = 48442  # enable only for a bounded debug experiment

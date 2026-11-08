@@ -29,7 +29,7 @@ OPT = -Os
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+BUILD_DIR ?= build-lab4-gcc13
 
 ######################################
 # source
@@ -37,12 +37,20 @@ BUILD_DIR = build
 # C sources
 C_SOURCES =  \
 Core/Src/main.c \
+Board/rtos_support.c \
+Middlewares/FreeRTOS/tasks.c \
+Middlewares/FreeRTOS/queue.c \
+Middlewares/FreeRTOS/list.c \
+Middlewares/FreeRTOS/portable/MemMang/heap_4.c \
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c \
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c \
 Board/board.c \
 Board/measure.c \
 Desk/worklog.c \
 Sensors/imu.c \
 Desk/desk.c \
 Desk/console.c \
+Desk/format.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c \
 Core/Src/stm32c0xx_it.c \
@@ -123,6 +131,8 @@ AS_INCLUDES =
 # C includes
 C_INCLUDES =  \
 -ICore/Inc \
+-IMiddlewares/FreeRTOS/include \
+-IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0 \
 -IBoard \
 -IDrivers/STM32C0xx_HAL_Driver/Inc \
 -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy \
@@ -133,7 +143,7 @@ C_INCLUDES =  \
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 
-CFLAGS += $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
+CFLAGS += -flto $(EXTRA_CFLAGS) $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 
 ifeq ($(DEBUG), 1)
 CFLAGS += -g -gdwarf-2
@@ -153,10 +163,15 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+LDFLAGS = -flto $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
+
+ifneq ($(BENCH_MODE),)
+C_SOURCES := $(filter-out Board/board.c,$(C_SOURCES)) Board/os_bench.c
+C_DEFS += -DDESKLIGHT_OS_BENCH=$(BENCH_MODE)
+endif
 
 
 #######################################
@@ -203,3 +218,7 @@ clean:
 
 OWN_OBJECTS = $(addprefix $(BUILD_DIR)/,main.o board.o measure.o worklog.o imu.o desk.o console.o stm32c0xx_it.o stm32c0xx_hal_msp.o syscalls.o sysmem.o)
 $(OWN_OBJECTS): CFLAGS += -Wextra -Werror
+
+# The GCC 10 ARM_CM0 naked assembly requires a separate compilation unit.
+$(BUILD_DIR)/portasm.o: CFLAGS += -fno-lto
+$(BUILD_DIR)/port.o: CFLAGS += -fno-lto -DSysTick_Handler=rtos_tick_handler
