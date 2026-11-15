@@ -1,0 +1,17 @@
+{
+  "ready": [
+    {
+      "start_ns": 12213875,
+      "end_ns": 34304881,
+      "text": "DeskLight ready base=2b6659f7746d tree=c26a59c460911c2e691ed9ab4335fe250ac6bde2b2efe9431ac8a830be848395 timer=SysTick_1ms cpu=48MHz"
+    }
+  ],
+  "first_status": [
+    {
+      "start_ns": 34307975,
+      "end_ns": 57462206,
+      "text": "STATUS t=1 mode=idle pir=0 pir_valid=0 raw=0 avg=0.0 light_valid=0 dark=0 angle=invalid imu_valid=0 norm_mg=0 need_light=0 tilt=0 fault=0"
+    }
+  ],
+  "note": "UART D2 VCD simulator timestamps; STATUS t provides MCU tick. Empty means unavailable."
+}

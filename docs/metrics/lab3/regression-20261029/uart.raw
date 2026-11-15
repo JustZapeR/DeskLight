@@ -1,0 +1,86 @@
+METRICS reset
+STATUS t=5195 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+BUILD base=2b6659f7746d tree=8976c45c58ca52433ac23e688e9a146ce59eba7d0ad9b29510b2437c4531cc0c
+STAT name=pir n=75 min_us=25 avg_us=31 max_us=44 jitter_min=-19312 jitter_max=64397 skipped=97 deadline=97
+STAT name=adc n=34 min_us=240 avg_us=243 max_us=252 jitter_min=-66539 jitter_max=49072 skipped=0 deadline=0
+STAT name=imu n=34 min_us=2659 avg_us=2663 max_us=2672 jitter_min=-63449 jitter_max=49072 skipped=0 deadline=0
+STAT name=control n=6001 min_us=48 avg_us=149 max_us=65587 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=export n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=loop n=6001 min_us=93 avg_us=528 max_us=68630 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=init n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+LOAD t_us=19276870 window_us=3463852 task_permille=288 awake_pct=100 stack_used=1392 stack_reserve=4096 heap_sbrk=0 rx_drop=0 ore=0 tx_drop=0 rx_peak=2 tx_peak=1118 coalesced=0
+COMMAND kind=11 received_us=19253384 begin_us=19256540 enqueue_done_us=19281086
+STATUS t=6197 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=7197 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+ERASE page=14 result=ERROR ff_bytes=0 sr=00000000
+COMMAND kind=10 received_us=25781216 begin_us=25781382 enqueue_done_us=25786592
+STATUS t=8197 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=9197 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+JOURNAL seq=0 valid=0 damaged=128 active_ms=0 dim_ms=0
+COMMAND kind=15 received_us=32696706 begin_us=32696885 enqueue_done_us=32697973
+STATUS t=10197 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+DIAGNOSTIC t=10232 forced_imu=1 forced_adc=0 paused_imu=0 paused_adc=0
+COMMAND kind=6 received_us=36253669 begin_us=36253986 enqueue_done_us=36255213
+STATUS t=10236 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=11236 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=12236 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=13236 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+DIAGNOSTIC t=13265 forced_imu=0 forced_adc=0 paused_imu=0 paused_adc=0
+COMMAND kind=7 received_us=48791609 begin_us=48791894 enqueue_done_us=48793119
+STATUS t=13308 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=14308 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=15308 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=16310 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=17310 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+DIAGNOSTIC t=17336 forced_imu=0 forced_adc=0 paused_imu=1 paused_adc=0
+COMMAND kind=18 received_us=63088648 begin_us=63088877 enqueue_done_us=63090106
+STATUS t=17793 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=18793 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=19793 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+DIAGNOSTIC t=19828 forced_imu=0 forced_adc=0 paused_imu=0 paused_adc=0
+COMMAND kind=19 received_us=72528722 begin_us=72528982 enqueue_done_us=72530214
+STATUS t=19857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=20857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=21857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=22857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=23857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+PROBE t=23885 address=69 result=ERROR
+COMMAND kind=5 received_us=86153682 begin_us=86156698 enqueue_done_us=86157475
+STATUS t=24857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=25857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=26857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=27857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+SAVE t_us=100511373 result=ERROR seq=0 elapsed_us=1417 hal_error=0
+COMMAND kind=14 received_us=100511175 begin_us=100511363 enqueue_done_us=100514152
+STATUS t=28857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=29857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=30857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+JOURNAL seq=0 valid=0 damaged=128 active_ms=0 dim_ms=0
+COMMAND kind=15 received_us=111508036 begin_us=111508230 enqueue_done_us=111509318
+STATUS t=31857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=32857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=33857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=34857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=35857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+BUILD base=2b6659f7746d tree=8976c45c58ca52433ac23e688e9a146ce59eba7d0ad9b29510b2437c4531cc0c
+STAT name=pir n=2795 min_us=25 avg_us=77 max_us=65564 jitter_min=-19849 jitter_max=68156 skipped=2855 deadline=2855
+STAT name=adc n=1130 min_us=239 avg_us=244 max_us=269 jitter_min=-68042 jitter_max=68050 skipped=0 deadline=0
+STAT name=imu n=1130 min_us=19 avg_us=2209 max_us=65572 jitter_min=-65492 jitter_max=65788 skipped=0 deadline=0
+STAT name=control n=258160 min_us=48 avg_us=106 max_us=65601 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=command n=10 min_us=763 avg_us=4027 max_us=24533 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=export n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=flash n=1 min_us=1417 avg_us=1417 max_us=1417 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=loop n=258160 min_us=93 avg_us=387 max_us=134165 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=init n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+LOAD t_us=128853205 window_us=113040186 task_permille=270 awake_pct=100 stack_used=1416 stack_reserve=4096 heap_sbrk=0 rx_drop=0 ore=0 tx_drop=0 rx_peak=4 tx_peak=1377 coalesced=0
+COMMAND kind=11 received_us=128831763 begin_us=128831944 enqueue_done_us=128857546
+JOURNAL seq=0 valid=0 damaged=128 active_ms=0 dim_ms=0
+COMMAND kind=15 received_us=128832458 begin_us=128859575 enqueue_done_us=128860663
+STATUS t=36857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=37857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=38857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=39857 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light

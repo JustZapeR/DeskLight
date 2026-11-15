@@ -1,0 +1,13 @@
+{"host_monotonic_s": 0.0006999580000000005, "last_mcu_ms": 0, "command": "metrics reset"}
+{"host_monotonic_s": 0.7556428329999999, "last_mcu_ms": 5195, "command": "stats"}
+{"host_monotonic_s": 2.758915875, "last_mcu_ms": 7197, "command": "storage probe"}
+{"host_monotonic_s": 4.758887875, "last_mcu_ms": 9197, "command": "journal"}
+{"host_monotonic_s": 5.758235, "last_mcu_ms": 10197, "command": "fault imu on"}
+{"host_monotonic_s": 8.794666542, "last_mcu_ms": 13236, "command": "fault imu off"}
+{"host_monotonic_s": 12.864586333, "last_mcu_ms": 17310, "command": "pause imu on"}
+{"host_monotonic_s": 15.353956625, "last_mcu_ms": 19793, "command": "pause imu off"}
+{"host_monotonic_s": 19.411312708, "last_mcu_ms": 23857, "command": "probe nack"}
+{"host_monotonic_s": 23.411950875, "last_mcu_ms": 27857, "command": "save"}
+{"host_monotonic_s": 26.40940125, "last_mcu_ms": 30857, "command": "journal"}
+{"host_monotonic_s": 31.410120042, "last_mcu_ms": 35857, "command": "stats"}
+{"host_monotonic_s": 31.410157875, "last_mcu_ms": 35857, "command": "journal"}

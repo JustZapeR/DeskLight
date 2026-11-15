@@ -1,0 +1,182 @@
+{
+  "source_sha256": "e743f47e5d9c430ffc1caf126901effcc6cc8519260e2668574471cd31158f8d",
+  "duration_us": 160281119.85,
+  "channels": {
+    "!": "D0",
+    "\"": "D1",
+    "#": "D3",
+    "$": "D4",
+    "%": "D5",
+    "&": "D7"
+  },
+  "probes": {
+    "D0": {
+      "width": {
+        "n": 1144,
+        "min_us": 2252.5499999970198,
+        "avg_us": 3501.4193181823725,
+        "max_us": 4989.725000008941
+      },
+      "period": {
+        "n": 1143,
+        "min_us": 7318.75,
+        "avg_us": 140115.25164041994,
+        "max_us": 862613.7749999911
+      }
+    },
+    "D1": {
+      "width": {
+        "n": 71,
+        "min_us": 1398.7250000014901,
+        "avg_us": 737836.7214788739,
+        "max_us": 776772.224999994
+      },
+      "period": {
+        "n": 70,
+        "min_us": 527723.5,
+        "avg_us": 1410564.6957142856,
+        "max_us": 10159490.175000004
+      }
+    },
+    "D4": {
+      "width": {
+        "n": 1144,
+        "min_us": 71.375,
+        "avg_us": 73.12803758721671,
+        "max_us": 75.67500001192093
+      },
+      "period": {
+        "n": 1143,
+        "min_us": 6347.375,
+        "avg_us": 140115.23862642172,
+        "max_us": 871339.6000000089
+      }
+    }
+  },
+  "pairs": [
+    {
+      "edge_us": 3506500.0,
+      "response_us": 3508269.525,
+      "latency_us": 1769.5249999999069
+    },
+    {
+      "edge_us": 10519500.0,
+      "response_us": 10530198.425,
+      "latency_us": 10698.425000000745
+    },
+    {
+      "edge_us": 17532500.0,
+      "response_us": 17550013.225,
+      "latency_us": 17513.22500000149
+    },
+    {
+      "edge_us": 24545500.0,
+      "response_us": 24549902.650000002,
+      "latency_us": 4402.650000002235
+    },
+    {
+      "edge_us": 31558500.0,
+      "response_us": 31569767.150000002,
+      "latency_us": 11267.150000002235
+    },
+    {
+      "edge_us": 38571500.0,
+      "response_us": 38589545.9,
+      "latency_us": 18045.89999999851
+    },
+    {
+      "edge_us": 45584500.0,
+      "response_us": 45589441.800000004,
+      "latency_us": 4941.80000000447
+    },
+    {
+      "edge_us": 52597500.0,
+      "response_us": 52609332.550000004,
+      "latency_us": 11832.55000000447
+    },
+    {
+      "edge_us": 59610500.0,
+      "response_us": 59629134.300000004,
+      "latency_us": 18634.30000000447
+    },
+    {
+      "edge_us": 66623500.0,
+      "response_us": 66628960.475,
+      "latency_us": 5460.47500000149
+    },
+    {
+      "edge_us": 73636500.0,
+      "response_us": 73641853.875,
+      "latency_us": 5353.875
+    },
+    {
+      "edge_us": 80649500.0,
+      "response_us": 81335066.35000001,
+      "latency_us": 685566.3500000089
+    },
+    {
+      "edge_us": 87662500.0,
+      "response_us": 87849305.15,
+      "latency_us": 186805.15000000596
+    },
+    {
+      "edge_us": 94675500.0,
+      "response_us": 94681391.3,
+      "latency_us": 5891.29999999702
+    },
+    {
+      "edge_us": 101688500.0,
+      "response_us": 102192099.575,
+      "latency_us": 503599.575000003
+    },
+    {
+      "edge_us": 108701500.0,
+      "response_us": 108702783.925,
+      "latency_us": 1283.9249999970198
+    },
+    {
+      "edge_us": 115714500.0,
+      "response_us": 115720989.2,
+      "latency_us": 6489.20000000298
+    },
+    {
+      "edge_us": 122727500.0,
+      "response_us": 123033412.375,
+      "latency_us": 305912.375
+    },
+    {
+      "edge_us": 129740500.0,
+      "response_us": 129740678.375,
+      "latency_us": 178.375
+    },
+    {
+      "edge_us": 136753500.0,
+      "response_us": 137369191.2,
+      "latency_us": 615691.1999999881
+    },
+    {
+      "edge_us": 143766500.0,
+      "response_us": 143882367.5,
+      "latency_us": 115867.5
+    },
+    {
+      "edge_us": 150779500.0,
+      "response_us": 150780229.275,
+      "latency_us": 729.2750000059605
+    },
+    {
+      "edge_us": 157792500.0,
+      "response_us": 158218381.57500002,
+      "latency_us": 425881.5750000179
+    }
+  ],
+  "ambiguous_pairs": 0,
+  "pir_to_marker": {
+    "n": 23,
+    "min_us": 178.375,
+    "avg_us": 128861.55108695856,
+    "max_us": 685566.3500000089
+  },
+  "pir_during_long_operation": 7,
+  "limits": "VCD timestamps in simulator time; D1 includes export or real flash calls; check raw records for truncated buffer and startup initial levels. PIR marker is handled poll, not necessarily LED."
+}

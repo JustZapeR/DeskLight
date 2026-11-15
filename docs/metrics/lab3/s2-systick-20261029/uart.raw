@@ -1,0 +1,34 @@
+METRICS reset
+STATUS t=3508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+BUILD base=2b6659f7746d tree=c26a59c460911c2e691ed9ab4335fe250ac6bde2b2efe9431ac8a830be848395
+STAT name=pir n=18 min_us=0 avg_us=0 max_us=0 jitter_min=-2000 jitter_max=2000 skipped=0 deadline=0
+STAT name=adc n=3 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=imu n=3 min_us=2000 avg_us=2333 max_us=3000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=control n=3701 min_us=0 avg_us=48 max_us=3000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=export n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=loop n=3701 min_us=0 avg_us=89 max_us=3000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=init n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+LOAD t_us=3554000 window_us=385000 task_permille=unavailable awake_pct=100 stack_used=1356 stack_reserve=4096 heap_sbrk=0 rx_drop=0 ore=0 tx_drop=0 rx_peak=2 tx_peak=1079 coalesced=0
+COMMAND kind=11 received_us=3534000 begin_us=3535000 enqueue_done_us=3558000
+JOURNAL seq=0 valid=0 damaged=128 active_ms=0 dim_ms=0
+COMMAND kind=15 received_us=3535000 begin_us=3560000 enqueue_done_us=3561000
+STATUS t=4508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=5508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=6508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=7508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=8508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=9508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=10508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=11508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=12508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=13508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=14508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=15508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=16508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=17508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=18508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=19508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=20508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0

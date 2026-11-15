@@ -1,0 +1,17 @@
+digraph DeskLight {
+ graph [rankdir=TB,bgcolor=white,fontname="Arial",pad=0.3,nodesep=0.35,ranksep=0.5];
+ node [shape=box,fontname="Arial",fontsize=15,margin="0.18,0.12",style=rounded,color="#345268"];
+ edge [fontname="Arial",fontsize=12,color="#506775"];
+ main [label="main: один super loop\nбез RTOS"];
+ command [label="UART parser\nдо 32 байтів, одна команда"];
+ sensors [label="PIR 20 мс / ADC 100 мс / IMU 100 мс\nФазові releases, skipped, deadline"];
+ control [label="Desk: activity / light / tilt / zero\nLED і статус, історія 64 секунд"];
+ journal [label="Checkpoint 60 с / save\n2 flash pages, CRC32, commit"];
+ export [label="history: справжня передача UART\nутримує foreground"];
+ irq [label="IRQ та час\nUSART2: RX + timestamp\nEXTI0: PIR event\nTIM3 CNT: 1 мкс\nSysTick: HAL tick + CNT service",color="#a15f28"];
+ main -> command -> sensors -> control -> journal -> main;
+ command -> export [label="history"];
+ export -> sensors;
+ irq -> command [style=dashed,label="RX ring"];
+ irq -> sensors [style=dashed,label="event, timer"];
+}

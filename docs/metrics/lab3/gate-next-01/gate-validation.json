@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "mcu_first_ms": 8508,
+  "mcu_last_ms": 28508,
+  "wall_seconds": 24.718110000000003,
+  "vcd_duration_us": 57783357.025,
+  "adc_period_us": {
+    "n": 576,
+    "min_us": 97206.375,
+    "avg_us": 100027.52118055556,
+    "max_us": 117056.82500000019
+  },
+  "boot_ready": {
+    "start_ns": 12213875,
+    "end_ns": 34304881,
+    "text": "DeskLight ready base=2b6659f7746d tree=c26a59c460911c2e691ed9ab4335fe250ac6bde2b2efe9431ac8a830be848395 timer=SysTick_1ms cpu=48MHz"
+  },
+  "first_boot_status": {
+    "start_ns": 34307975,
+    "end_ns": 57462206,
+    "text": "STATUS t=1 mode=idle pir=0 pir_valid=0 raw=0 avg=0.0 light_valid=0 dark=0 angle=invalid imu_valid=0 norm_mg=0 need_light=0 tilt=0 fault=0"
+  },
+  "vcd_sha256": "f875d3d0f11272a0ab8903d94e08fffc0fab8501ed6e911e0f9ec622ee8ab03c",
+  "note": "Clock gate only; 20 seconds is not S1 and does not prove NVM."
+}

@@ -1,0 +1,439 @@
+{"host_monotonic_s": 0.0005142089999999877, "last_mcu_ms": 0, "command": "metrics reset"}
+{"host_monotonic_s": 0.012587958999999982, "last_mcu_ms": 4509, "command": "stats"}
+{"host_monotonic_s": 60.628736583999995, "last_mcu_ms": 65132, "command": "stats"}
+{"host_monotonic_s": 65.629874667, "last_mcu_ms": 70132, "command": "metrics reset"}
+{"host_monotonic_s": 65.629967417, "last_mcu_ms": 70132, "command": "history"}
+{"host_monotonic_s": 65.629989917, "last_mcu_ms": 70132, "command": "mode auto"}
+{"host_monotonic_s": 66.6302195, "last_mcu_ms": 70965, "command": "mode auto"}
+{"host_monotonic_s": 66.930011292, "last_mcu_ms": 71265, "command": "history"}
+{"host_monotonic_s": 67.634116792, "last_mcu_ms": 71265, "command": "mode auto"}
+{"host_monotonic_s": 68.234109084, "last_mcu_ms": 72565, "command": "history"}
+{"host_monotonic_s": 68.634273417, "last_mcu_ms": 72565, "command": "mode auto"}
+{"host_monotonic_s": 69.539084917, "last_mcu_ms": 73865, "command": "history"}
+{"host_monotonic_s": 69.638582292, "last_mcu_ms": 73865, "command": "mode auto"}
+{"host_monotonic_s": 70.641771334, "last_mcu_ms": 74865, "command": "mode auto"}
+{"host_monotonic_s": 70.839208625, "last_mcu_ms": 75182, "command": "history"}
+{"host_monotonic_s": 71.64549112499999, "last_mcu_ms": 76121, "command": "mode auto"}
+{"host_monotonic_s": 72.142481875, "last_mcu_ms": 76465, "command": "history"}
+{"host_monotonic_s": 72.649543084, "last_mcu_ms": 76465, "command": "mode auto"}
+{"host_monotonic_s": 73.44431816699999, "last_mcu_ms": 77765, "command": "history"}
+{"host_monotonic_s": 73.65364591699999, "last_mcu_ms": 77765, "command": "mode auto"}
+{"host_monotonic_s": 74.65394875, "last_mcu_ms": 79065, "command": "mode auto"}
+{"host_monotonic_s": 74.74936025, "last_mcu_ms": 79185, "command": "history"}
+{"host_monotonic_s": 75.655611417, "last_mcu_ms": 80065, "command": "mode auto"}
+{"host_monotonic_s": 76.049578, "last_mcu_ms": 80365, "command": "history"}
+{"host_monotonic_s": 76.657567417, "last_mcu_ms": 80365, "command": "mode auto"}
+{"host_monotonic_s": 77.3512355, "last_mcu_ms": 81665, "command": "history"}
+{"host_monotonic_s": 77.658925334, "last_mcu_ms": 81665, "command": "mode auto"}
+{"host_monotonic_s": 78.654307542, "last_mcu_ms": 82965, "command": "history"}
+{"host_monotonic_s": 78.659544209, "last_mcu_ms": 82965, "command": "mode auto"}
+{"host_monotonic_s": 79.660403542, "last_mcu_ms": 83965, "command": "mode auto"}
+{"host_monotonic_s": 79.955721375, "last_mcu_ms": 84265, "command": "history"}
+{"host_monotonic_s": 80.665604417, "last_mcu_ms": 84265, "command": "mode auto"}
+{"host_monotonic_s": 81.260886959, "last_mcu_ms": 85662, "command": "history"}
+{"host_monotonic_s": 81.668529334, "last_mcu_ms": 85662, "command": "mode auto"}
+{"host_monotonic_s": 82.564406334, "last_mcu_ms": 86862, "command": "history"}
+{"host_monotonic_s": 82.67338504199999, "last_mcu_ms": 86862, "command": "mode auto"}
+{"host_monotonic_s": 83.678509584, "last_mcu_ms": 88162, "command": "mode auto"}
+{"host_monotonic_s": 83.865541417, "last_mcu_ms": 88220, "command": "history"}
+{"host_monotonic_s": 84.679886334, "last_mcu_ms": 89155, "command": "mode auto"}
+{"host_monotonic_s": 85.168890334, "last_mcu_ms": 89665, "command": "history"}
+{"host_monotonic_s": 85.684278667, "last_mcu_ms": 89665, "command": "mode auto"}
+{"host_monotonic_s": 86.47337474999999, "last_mcu_ms": 90765, "command": "history"}
+{"host_monotonic_s": 86.684339667, "last_mcu_ms": 90765, "command": "mode auto"}
+{"host_monotonic_s": 87.686351292, "last_mcu_ms": 92065, "command": "mode auto"}
+{"host_monotonic_s": 87.778617834, "last_mcu_ms": 92219, "command": "history"}
+{"host_monotonic_s": 88.6912765, "last_mcu_ms": 93165, "command": "mode auto"}
+{"host_monotonic_s": 89.082658125, "last_mcu_ms": 93465, "command": "history"}
+{"host_monotonic_s": 89.69542775, "last_mcu_ms": 93465, "command": "mode auto"}
+{"host_monotonic_s": 90.38680275, "last_mcu_ms": 94765, "command": "history"}
+{"host_monotonic_s": 90.700489125, "last_mcu_ms": 94765, "command": "mode auto"}
+{"host_monotonic_s": 91.692606125, "last_mcu_ms": 96065, "command": "history"}
+{"host_monotonic_s": 91.703924667, "last_mcu_ms": 96065, "command": "mode auto"}
+{"host_monotonic_s": 92.707423709, "last_mcu_ms": 97065, "command": "mode auto"}
+{"host_monotonic_s": 92.99568504199999, "last_mcu_ms": 97365, "command": "history"}
+{"host_monotonic_s": 93.71060204199999, "last_mcu_ms": 97365, "command": "mode auto"}
+{"host_monotonic_s": 94.29913991699999, "last_mcu_ms": 98665, "command": "history"}
+{"host_monotonic_s": 94.711438917, "last_mcu_ms": 98665, "command": "mode auto"}
+{"host_monotonic_s": 95.601366292, "last_mcu_ms": 99965, "command": "history"}
+{"host_monotonic_s": 95.715940084, "last_mcu_ms": 99965, "command": "mode auto"}
+{"host_monotonic_s": 96.72114441699999, "last_mcu_ms": 100965, "command": "mode auto"}
+{"host_monotonic_s": 96.90275629199999, "last_mcu_ms": 101265, "command": "history"}
+{"host_monotonic_s": 97.723734209, "last_mcu_ms": 102194, "command": "mode auto"}
+{"host_monotonic_s": 98.207592584, "last_mcu_ms": 102565, "command": "history"}
+{"host_monotonic_s": 98.725763209, "last_mcu_ms": 102565, "command": "mode auto"}
+{"host_monotonic_s": 99.508227084, "last_mcu_ms": 103865, "command": "history"}
+{"host_monotonic_s": 99.725804375, "last_mcu_ms": 103865, "command": "mode auto"}
+{"host_monotonic_s": 100.728510917, "last_mcu_ms": 105165, "command": "mode auto"}
+{"host_monotonic_s": 100.8114465, "last_mcu_ms": 105271, "command": "history"}
+{"host_monotonic_s": 101.73099325, "last_mcu_ms": 106165, "command": "mode auto"}
+{"host_monotonic_s": 102.11283675, "last_mcu_ms": 106465, "command": "history"}
+{"host_monotonic_s": 102.733586084, "last_mcu_ms": 106465, "command": "mode auto"}
+{"host_monotonic_s": 103.418030625, "last_mcu_ms": 107765, "command": "history"}
+{"host_monotonic_s": 103.73805791699999, "last_mcu_ms": 107765, "command": "mode auto"}
+{"host_monotonic_s": 104.71840962499999, "last_mcu_ms": 109065, "command": "history"}
+{"host_monotonic_s": 104.74140262499999, "last_mcu_ms": 109065, "command": "mode auto"}
+{"host_monotonic_s": 105.747212417, "last_mcu_ms": 110065, "command": "mode auto"}
+{"host_monotonic_s": 106.02173125, "last_mcu_ms": 110365, "command": "history"}
+{"host_monotonic_s": 106.749533042, "last_mcu_ms": 110365, "command": "mode auto"}
+{"host_monotonic_s": 107.322403167, "last_mcu_ms": 111665, "command": "history"}
+{"host_monotonic_s": 107.751809792, "last_mcu_ms": 111665, "command": "mode auto"}
+{"host_monotonic_s": 108.623719459, "last_mcu_ms": 112965, "command": "history"}
+{"host_monotonic_s": 108.75291754199999, "last_mcu_ms": 112965, "command": "mode auto"}
+{"host_monotonic_s": 109.758215167, "last_mcu_ms": 113965, "command": "mode auto"}
+{"host_monotonic_s": 109.92394241699999, "last_mcu_ms": 114282, "command": "history"}
+{"host_monotonic_s": 110.76273258399999, "last_mcu_ms": 115215, "command": "mode auto"}
+{"host_monotonic_s": 111.227846167, "last_mcu_ms": 115721, "command": "history"}
+{"host_monotonic_s": 111.767120084, "last_mcu_ms": 115721, "command": "mode auto"}
+{"host_monotonic_s": 112.532486334, "last_mcu_ms": 116865, "command": "history"}
+{"host_monotonic_s": 112.7681455, "last_mcu_ms": 116865, "command": "mode auto"}
+{"host_monotonic_s": 113.773967875, "last_mcu_ms": 118165, "command": "mode auto"}
+{"host_monotonic_s": 113.83250470899999, "last_mcu_ms": 118299, "command": "history"}
+{"host_monotonic_s": 114.77715325, "last_mcu_ms": 119165, "command": "mode auto"}
+{"host_monotonic_s": 115.137461917, "last_mcu_ms": 119465, "command": "history"}
+{"host_monotonic_s": 115.779880792, "last_mcu_ms": 119465, "command": "mode auto"}
+{"host_monotonic_s": 116.439406292, "last_mcu_ms": 120765, "command": "history"}
+{"host_monotonic_s": 116.78481333399999, "last_mcu_ms": 120765, "command": "mode auto"}
+{"host_monotonic_s": 117.740718334, "last_mcu_ms": 122065, "command": "history"}
+{"host_monotonic_s": 117.78732925, "last_mcu_ms": 122065, "command": "mode auto"}
+{"host_monotonic_s": 118.787488375, "last_mcu_ms": 123065, "command": "mode auto"}
+{"host_monotonic_s": 119.044441875, "last_mcu_ms": 123365, "command": "history"}
+{"host_monotonic_s": 119.78909875, "last_mcu_ms": 123365, "command": "mode auto"}
+{"host_monotonic_s": 120.348086625, "last_mcu_ms": 124665, "command": "history"}
+{"host_monotonic_s": 120.79384733399999, "last_mcu_ms": 124665, "command": "mode auto"}
+{"host_monotonic_s": 121.64976045899999, "last_mcu_ms": 125965, "command": "history"}
+{"host_monotonic_s": 121.793595625, "last_mcu_ms": 125965, "command": "mode auto"}
+{"host_monotonic_s": 122.79700925, "last_mcu_ms": 127265, "command": "mode auto"}
+{"host_monotonic_s": 122.951649667, "last_mcu_ms": 127320, "command": "history"}
+{"host_monotonic_s": 123.80151425, "last_mcu_ms": 128265, "command": "mode auto"}
+{"host_monotonic_s": 124.253382917, "last_mcu_ms": 128565, "command": "history"}
+{"host_monotonic_s": 124.80584225, "last_mcu_ms": 128565, "command": "mode auto"}
+{"host_monotonic_s": 125.559328709, "last_mcu_ms": 129865, "command": "history"}
+{"host_monotonic_s": 125.809183834, "last_mcu_ms": 129865, "command": "mode auto"}
+{"host_monotonic_s": 126.387926084, "last_mcu_ms": 130854, "command": "stats"}
+{"host_monotonic_s": 126.81344658399999, "last_mcu_ms": 131165, "command": "mode auto"}
+{"host_monotonic_s": 126.865092375, "last_mcu_ms": 131337, "command": "history"}
+{"host_monotonic_s": 127.81571804199999, "last_mcu_ms": 132265, "command": "mode auto"}
+{"host_monotonic_s": 128.169866375, "last_mcu_ms": 132465, "command": "history"}
+{"host_monotonic_s": 128.818494584, "last_mcu_ms": 132465, "command": "mode auto"}
+{"host_monotonic_s": 129.470803792, "last_mcu_ms": 133865, "command": "history"}
+{"host_monotonic_s": 129.822802875, "last_mcu_ms": 133865, "command": "mode auto"}
+{"host_monotonic_s": 130.772459875, "last_mcu_ms": 135165, "command": "history"}
+{"host_monotonic_s": 130.82774237499999, "last_mcu_ms": 135165, "command": "mode auto"}
+{"host_monotonic_s": 131.828154792, "last_mcu_ms": 136165, "command": "mode auto"}
+{"host_monotonic_s": 132.073462375, "last_mcu_ms": 136465, "command": "history"}
+{"host_monotonic_s": 132.833477875, "last_mcu_ms": 136465, "command": "mode auto"}
+{"host_monotonic_s": 133.377878417, "last_mcu_ms": 137765, "command": "history"}
+{"host_monotonic_s": 133.8383135, "last_mcu_ms": 137765, "command": "mode auto"}
+{"host_monotonic_s": 134.678098375, "last_mcu_ms": 139065, "command": "history"}
+{"host_monotonic_s": 134.840623209, "last_mcu_ms": 139065, "command": "mode auto"}
+{"host_monotonic_s": 135.841503459, "last_mcu_ms": 140065, "command": "mode auto"}
+{"host_monotonic_s": 135.980064167, "last_mcu_ms": 140375, "command": "history"}
+{"host_monotonic_s": 136.84553725, "last_mcu_ms": 141276, "command": "mode auto"}
+{"host_monotonic_s": 137.280193709, "last_mcu_ms": 141665, "command": "history"}
+{"host_monotonic_s": 137.845938459, "last_mcu_ms": 141665, "command": "mode auto"}
+{"host_monotonic_s": 138.586381959, "last_mcu_ms": 142965, "command": "history"}
+{"host_monotonic_s": 138.84811299999998, "last_mcu_ms": 142965, "command": "mode auto"}
+{"host_monotonic_s": 139.853030292, "last_mcu_ms": 144265, "command": "mode auto"}
+{"host_monotonic_s": 139.88917154199999, "last_mcu_ms": 144379, "command": "history"}
+{"host_monotonic_s": 140.85536837499998, "last_mcu_ms": 145265, "command": "mode auto"}
+{"host_monotonic_s": 141.19270925, "last_mcu_ms": 145565, "command": "history"}
+{"host_monotonic_s": 141.860206584, "last_mcu_ms": 145565, "command": "mode auto"}
+{"host_monotonic_s": 142.496739542, "last_mcu_ms": 146865, "command": "history"}
+{"host_monotonic_s": 142.861692375, "last_mcu_ms": 146865, "command": "mode auto"}
+{"host_monotonic_s": 143.80002275, "last_mcu_ms": 148165, "command": "history"}
+{"host_monotonic_s": 143.865306834, "last_mcu_ms": 148165, "command": "mode auto"}
+{"host_monotonic_s": 144.86895625, "last_mcu_ms": 149165, "command": "mode auto"}
+{"host_monotonic_s": 145.102600334, "last_mcu_ms": 149465, "command": "history"}
+{"host_monotonic_s": 145.872162459, "last_mcu_ms": 149465, "command": "mode auto"}
+{"host_monotonic_s": 146.404655542, "last_mcu_ms": 150781, "command": "history"}
+{"host_monotonic_s": 146.873605584, "last_mcu_ms": 150781, "command": "mode auto"}
+{"host_monotonic_s": 147.706624, "last_mcu_ms": 152065, "command": "history"}
+{"host_monotonic_s": 147.875368875, "last_mcu_ms": 152065, "command": "mode auto"}
+{"host_monotonic_s": 148.877964375, "last_mcu_ms": 153365, "command": "mode auto"}
+{"host_monotonic_s": 149.00774175, "last_mcu_ms": 153420, "command": "history"}
+{"host_monotonic_s": 149.881197125, "last_mcu_ms": 154365, "command": "mode auto"}
+{"host_monotonic_s": 150.308030375, "last_mcu_ms": 154665, "command": "history"}
+{"host_monotonic_s": 150.881873834, "last_mcu_ms": 154665, "command": "mode auto"}
+{"host_monotonic_s": 151.610407625, "last_mcu_ms": 155965, "command": "history"}
+{"host_monotonic_s": 151.882185875, "last_mcu_ms": 155965, "command": "mode auto"}
+{"host_monotonic_s": 152.888235584, "last_mcu_ms": 157265, "command": "mode auto"}
+{"host_monotonic_s": 152.91263125, "last_mcu_ms": 157265, "command": "history"}
+{"host_monotonic_s": 153.889910292, "last_mcu_ms": 158265, "command": "mode auto"}
+{"host_monotonic_s": 154.216065875, "last_mcu_ms": 158565, "command": "history"}
+{"host_monotonic_s": 154.890460084, "last_mcu_ms": 158565, "command": "mode auto"}
+{"host_monotonic_s": 155.52957129199999, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 155.894168542, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 156.821021792, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 156.898297084, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 157.902292334, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 158.123566709, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 158.903975, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 159.427464917, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 159.908020667, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 160.728601459, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 160.909822959, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 161.91081441699998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 162.033702584, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 162.916203625, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 163.3377455, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 163.921342542, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 164.64309, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 164.92220675, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 165.923135334, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 165.946321584, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 166.925203042, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 167.247430167, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 167.927447459, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 168.549488667, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 168.930186042, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 169.851035292, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 169.935460125, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 170.939929584, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 171.155778292, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 171.943944584, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 172.460382959, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 172.94611824999998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 173.761638834, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 173.94817575, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 174.949975917, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 175.061910584, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 175.954311625, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 176.362489, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 176.956411834, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 177.6660085, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 177.958093875, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 178.961270875, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 178.967777917, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 179.963993834, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 180.272955709, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 180.96579175, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 181.577734542, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 181.968648, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 182.880282, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 182.971572542, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 183.974335917, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 184.18105037499998, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 184.976806709, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 185.481456292, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 185.979450792, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 186.786924334, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 186.98253, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 187.9842325, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 188.08717925, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 188.989510125, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 189.39307108399998, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 189.991464084, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 190.69595512499998, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 190.994696959, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 192.000329, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 192.000603875, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 193.005751584, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 193.306411209, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 194.01108754199998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 194.607424584, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 195.01667287499998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 195.911956417, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 196.01809525, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 197.023183792, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 197.216370834, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 198.028729042, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 198.51968695899998, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 199.030606542, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 199.821707667, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 200.03137775, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 201.033032209, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 201.123875334, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 202.034927209, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 202.424252125, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 203.036897542, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 203.730311209, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 204.041080375, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 205.03482745899998, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 205.04098875, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 206.043696959, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 206.340936417, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 207.047985875, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 207.641280459, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 208.049605584, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 208.943166959, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 209.05048324999998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 210.055916584, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 210.243307417, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 211.059989292, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 211.545976375, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 212.061714584, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 212.851321417, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 213.06276929199998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 214.06660083399998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 214.153729584, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 215.07289649999998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 215.454921834, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 216.074933667, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 216.7582635, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 217.08088608399999, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 218.06321725, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 218.081585167, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 219.081871042, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 219.36329675, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 220.085174375, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 220.66400124999998, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 221.089560542, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 221.965098917, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 222.091824334, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 223.097047875, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 223.268462209, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 224.09895995899998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 224.574155542, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 225.099505, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 225.877460334, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 226.103719542, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 227.1060965, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 227.18087425, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 228.108503792, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 228.48328899999998, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 229.11006749999999, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 229.787881542, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 230.114003292, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 231.091671, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 231.117052084, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 232.120183917, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 232.397198917, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 233.1231365, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 233.697725167, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 234.127990417, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 234.997765209, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 235.128847834, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 236.132685042, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 236.303491334, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 237.133416125, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 237.605711459, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 238.13631949999998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 238.909306, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 239.142343375, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 240.14742225, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 240.212880375, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 241.148877542, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 241.516492584, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 242.154017709, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 242.82093425, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 243.15608275, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 244.125684542, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 244.160148792, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 245.162868834, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 245.429889959, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 246.167986209, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 246.734215084, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 247.172509584, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 248.036309, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 248.177952959, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 249.183398209, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 249.337337334, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 250.187830459, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 250.637863417, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 251.190985625, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 251.941240292, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 252.194708209, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 253.196580667, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 253.245664959, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 254.19764204199998, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 254.549246584, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 255.198636084, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 255.850844, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 256.202904625, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 257.156178209, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 257.205268459, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 258.211095334, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 258.45749, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 259.213230875, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 259.760769709, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 260.218505625, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 261.064701084, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 261.221032625, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 262.225640334, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 262.366312167, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 263.226693209, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 263.668503334, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 264.2299725, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 264.971230084, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 265.234552834, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 266.23535954199997, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 266.2715215, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 267.240590917, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 267.573151459, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 268.240890375, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 268.877738209, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 269.244895667, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 270.1822615, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 270.24539333399997, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 271.249800375, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 271.485969459, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 272.255751875, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 272.790556959, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 273.258306084, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 274.091112667, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 274.259729917, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 275.263394625, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 275.393556917, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 276.269261625, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 276.69617675, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 277.270500167, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 277.996505542, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 278.271111917, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 279.271987, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 279.296865542, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 280.277514084, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 280.598503209, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 281.281939292, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 281.899469417, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 282.283370917, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 283.205752917, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 283.285397334, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 284.290318959, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 284.508869792, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 285.291047709, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 285.80923475, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 286.292335375, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 287.11519325, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 287.292752959, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 288.296300542, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 288.41844125, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 289.296549917, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 289.71868625, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 290.299381792, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 291.020798584, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 291.299611417, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 292.301223042, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 292.324821459, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 293.306673584, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 293.628519459, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 294.307553167, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 294.933600959, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 295.310330834, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 296.23578, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 296.31443624999997, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 297.316061667, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 297.539408375, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 298.317245209, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 298.84421016699997, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 299.320673292, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 300.148337084, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 300.325753875, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 301.326197959, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 301.454516292, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 302.328506667, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 302.760476709, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 303.333773417, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 304.064913709, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 304.33820587499997, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 305.338437209, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 305.3690555, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 306.341538834, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 306.674022334, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 307.343531417, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 307.974877, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 308.347913709, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 309.275586084, "last_mcu_ms": 159865, "command": "history"}
+{"host_monotonic_s": 309.350286459, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 310.351183125, "last_mcu_ms": 159865, "command": "mode auto"}
+{"host_monotonic_s": 310.579958709, "last_mcu_ms": 159865, "command": "history"}

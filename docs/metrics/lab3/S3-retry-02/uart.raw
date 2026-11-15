@@ -1,0 +1,83 @@
+METRICS reset
+STATUS t=26509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+BUILD base=2b6659f7746d tree=c26a59c460911c2e691ed9ab4335fe250ac6bde2b2efe9431ac8a830be848395
+STAT name=pir n=37 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=adc n=7 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=imu n=7 min_us=2000 avg_us=2571 max_us=3000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=control n=7466 min_us=0 avg_us=52 max_us=3000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=export n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=loop n=7466 min_us=0 avg_us=91 max_us=4000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=init n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+LOAD t_us=26550000 window_us=777000 task_permille=unavailable awake_pct=100 stack_used=1376 stack_reserve=4096 heap_sbrk=0 rx_drop=0 ore=0 tx_drop=0 rx_peak=2 tx_peak=1072 coalesced=0
+COMMAND kind=11 received_us=26531000 begin_us=26531000 enqueue_done_us=26554000
+STATUS t=27509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=28509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=29509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=30509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=31509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=31555000 react_us=31573000 delay_us=18000
+STATUS t=32509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=33509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=34509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=35509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=36509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=37509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=38509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=38569000 react_us=38573000 delay_us=4000
+STATUS t=39509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=40509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=41509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=42509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=43509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=44509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=45509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=45582000 react_us=45593000 delay_us=11000
+STATUS t=46509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=47509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=48509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=49509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=50509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=51509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=52509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=52595000 react_us=52613000 delay_us=18000
+STATUS t=53509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=54509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=55509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=56509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=57509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=58509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=59509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=59608000 react_us=59613000 delay_us=5000
+SAVE t_us=60001000 result=ERROR seq=0 elapsed_us=1000 hal_error=0
+STATUS t=60509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=61509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=62509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=63509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=64509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=65509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=66509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=66621000 react_us=66633000 delay_us=12000
+STATUS t=67509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=68509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=69509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=70509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=71509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=72509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=73509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=73634000 react_us=73653000 delay_us=19000
+STATUS t=74509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=75509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=76509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=77509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=78509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=79509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=80509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=80647000 react_us=80653000 delay_us=6000
+STATUS t=81509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=82509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=83509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=84509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=85509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0

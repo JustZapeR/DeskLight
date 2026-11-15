@@ -47,3 +47,7 @@ User B1 PC13 не має продуктової дії, це збережена 
 .ioc уточнює ADC_IN0, rank 1, один conversion та sample 160.5 циклів за форматом прикладу ST CubeC0 v1.0.1. IRQ USART2 і runtime ADC належать Board; повна регенерація CubeMX не виконувалась і потребує узгодження власників init/IRQ. Статична перевірка не є сертифікацією регенерації.
 
 ARM size: text 23428, data 140, bss 4316 байтів. Flash text+data 23568 з 32768, статичний RAM data+bss 4456 з 12288. Максимальний stack не виміряно.
+
+## ЛР4: розподіл виконання
+
+Попередній super-loop розділ описує базову ЛР3. На FreeRTOS desk priority3 володіє FSM/sensors/history, work priority1 отримує4commandIDs для повільних операцій. IRQ priority3 зберігають RX/PIR, desk очікує1tick. Snapshot history/totals/metrics захищено короткою criticalsection. [Повний дизайн і фактичні межі](rtos-design.md). Продуктовий I2C має одного власника desk; mutex/binarysemaphore порівнюються окремим OSexperiment.

@@ -1,0 +1,52 @@
+{"host_monotonic_s": 0.0006745420000000002, "last_mcu_ms": 0, "command": "metrics reset"}
+{"host_monotonic_s": 0.17495062500000003, "last_mcu_ms": 9509, "command": "stats"}
+{"host_monotonic_s": 60.175470958, "last_mcu_ms": 69509, "command": "stats"}
+{"host_monotonic_s": 65.173018333, "last_mcu_ms": 74509, "command": "metrics reset"}
+{"host_monotonic_s": 65.173081708, "last_mcu_ms": 74509, "command": "history"}
+{"host_monotonic_s": 65.1731015, "last_mcu_ms": 74509, "command": "mode auto"}
+{"host_monotonic_s": 66.174260125, "last_mcu_ms": 75343, "command": "mode auto"}
+{"host_monotonic_s": 66.476771, "last_mcu_ms": 75644, "command": "history"}
+{"host_monotonic_s": 67.179360958, "last_mcu_ms": 75644, "command": "mode auto"}
+{"host_monotonic_s": 67.781380542, "last_mcu_ms": 76944, "command": "history"}
+{"host_monotonic_s": 68.184502583, "last_mcu_ms": 76944, "command": "mode auto"}
+{"host_monotonic_s": 69.082588667, "last_mcu_ms": 78244, "command": "history"}
+{"host_monotonic_s": 69.186467542, "last_mcu_ms": 78244, "command": "mode auto"}
+{"host_monotonic_s": 70.18747225, "last_mcu_ms": 79244, "command": "mode auto"}
+{"host_monotonic_s": 70.3835075, "last_mcu_ms": 79550, "command": "history"}
+{"host_monotonic_s": 71.189733667, "last_mcu_ms": 80496, "command": "mode auto"}
+{"host_monotonic_s": 71.688424083, "last_mcu_ms": 80844, "command": "history"}
+{"host_monotonic_s": 72.193896083, "last_mcu_ms": 80844, "command": "mode auto"}
+{"host_monotonic_s": 72.992362792, "last_mcu_ms": 82144, "command": "history"}
+{"host_monotonic_s": 73.195791292, "last_mcu_ms": 82144, "command": "mode auto"}
+{"host_monotonic_s": 74.19967383299999, "last_mcu_ms": 83444, "command": "mode auto"}
+{"host_monotonic_s": 74.293055333, "last_mcu_ms": 83581, "command": "history"}
+{"host_monotonic_s": 75.201880417, "last_mcu_ms": 84443, "command": "mode auto"}
+{"host_monotonic_s": 75.59694325, "last_mcu_ms": 84744, "command": "history"}
+{"host_monotonic_s": 76.203268708, "last_mcu_ms": 84744, "command": "mode auto"}
+{"host_monotonic_s": 76.900145458, "last_mcu_ms": 86044, "command": "history"}
+{"host_monotonic_s": 77.209438458, "last_mcu_ms": 86044, "command": "mode auto"}
+{"host_monotonic_s": 78.204829625, "last_mcu_ms": 87343, "command": "history"}
+{"host_monotonic_s": 78.211035667, "last_mcu_ms": 87343, "command": "mode auto"}
+{"host_monotonic_s": 79.214006292, "last_mcu_ms": 88343, "command": "mode auto"}
+{"host_monotonic_s": 79.505146583, "last_mcu_ms": 88644, "command": "history"}
+{"host_monotonic_s": 80.217819042, "last_mcu_ms": 88644, "command": "mode auto"}
+{"host_monotonic_s": 80.806829125, "last_mcu_ms": 89943, "command": "history"}
+{"host_monotonic_s": 81.223520167, "last_mcu_ms": 89943, "command": "mode auto"}
+{"host_monotonic_s": 82.108338542, "last_mcu_ms": 91243, "command": "history"}
+{"host_monotonic_s": 82.227604125, "last_mcu_ms": 91243, "command": "mode auto"}
+{"host_monotonic_s": 83.2311965, "last_mcu_ms": 92543, "command": "mode auto"}
+{"host_monotonic_s": 83.411202958, "last_mcu_ms": 92599, "command": "history"}
+{"host_monotonic_s": 84.23673295799999, "last_mcu_ms": 93543, "command": "mode auto"}
+{"host_monotonic_s": 84.714329333, "last_mcu_ms": 93843, "command": "history"}
+{"host_monotonic_s": 85.2410755, "last_mcu_ms": 93843, "command": "mode auto"}
+{"host_monotonic_s": 86.01915774999999, "last_mcu_ms": 95143, "command": "history"}
+{"host_monotonic_s": 86.242177625, "last_mcu_ms": 95143, "command": "mode auto"}
+{"host_monotonic_s": 87.24488283299999, "last_mcu_ms": 96443, "command": "mode auto"}
+{"host_monotonic_s": 87.32055174999999, "last_mcu_ms": 96621, "command": "history"}
+{"host_monotonic_s": 88.247893083, "last_mcu_ms": 97443, "command": "mode auto"}
+{"host_monotonic_s": 88.625659917, "last_mcu_ms": 97743, "command": "history"}
+{"host_monotonic_s": 89.251717333, "last_mcu_ms": 97743, "command": "mode auto"}
+{"host_monotonic_s": 89.92854925, "last_mcu_ms": 99143, "command": "history"}
+{"host_monotonic_s": 90.252256375, "last_mcu_ms": 99143, "command": "mode auto"}
+{"host_monotonic_s": 91.232250708, "last_mcu_ms": 100443, "command": "history"}
+{"host_monotonic_s": 91.255087167, "last_mcu_ms": 100443, "command": "mode auto"}

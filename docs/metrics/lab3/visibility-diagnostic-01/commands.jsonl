@@ -1,0 +1,4 @@
+{"host_monotonic_s": 0.0006440840000000447, "last_mcu_ms": 0, "command": "metrics reset"}
+{"host_monotonic_s": 0.8655954170000001, "last_mcu_ms": 8509, "command": "stats"}
+{"host_monotonic_s": 60.902007084, "last_mcu_ms": 68509, "command": "stats"}
+{"host_monotonic_s": 121.0641775, "last_mcu_ms": 128509, "command": "stats"}

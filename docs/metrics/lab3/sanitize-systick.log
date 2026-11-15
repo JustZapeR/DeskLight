@@ -1,0 +1,3 @@
+mkdir -p build/sanitize
+cc -std=c11 -Wall -Wextra -Werror -g -fsanitize=address,undefined -fno-omit-frame-pointer test_systick_time.c -o build/sanitize/systick_time
+SysTick conversion PASS: one-hour timeline, 32-bit microsecond and tick wraps

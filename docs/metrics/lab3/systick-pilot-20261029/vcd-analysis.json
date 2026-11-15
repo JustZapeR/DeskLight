@@ -1,0 +1,66 @@
+{
+  "source_sha256": "e11238df5b8b47cb108aec8da57d905d067580634ea897314bce7d5f8e2ba4a1",
+  "duration_us": 95394647.925,
+  "channels": {
+    "!": "D0",
+    "\"": "D1",
+    "#": "D2",
+    "$": "D3",
+    "%": "D4",
+    "&": "D5",
+    "'": "D6",
+    "(": "D7"
+  },
+  "probes": {
+    "D0": {
+      "width": {
+        "n": 953,
+        "min_us": 2.5,
+        "avg_us": 2485.5894018879894,
+        "max_us": 2643.0999999996275
+      },
+      "period": {
+        "n": 952,
+        "min_us": 96550.07499999925,
+        "avg_us": 100012.65840336135,
+        "max_us": 113911.125
+      }
+    },
+    "D1": {
+      "width": {
+        "n": 2,
+        "min_us": 1398.7250000014901,
+        "avg_us": 1399.9000000003725,
+        "max_us": 1401.074999999255
+      },
+      "period": {
+        "n": 1,
+        "min_us": 33451829.674999997,
+        "avg_us": 33451829.674999997,
+        "max_us": 33451829.674999997
+      }
+    },
+    "D4": {
+      "width": {
+        "n": 953,
+        "min_us": 72.30000000000291,
+        "avg_us": 73.16610703090623,
+        "max_us": 73.17500001192093
+      },
+      "period": {
+        "n": 952,
+        "min_us": 96549.69999999925,
+        "avg_us": 100012.63174894959,
+        "max_us": 113914.625
+      }
+    }
+  },
+  "pairs": [],
+  "ambiguous_pairs": 0,
+  "pir_to_marker": {
+    "n": 0,
+    "status": "not measured"
+  },
+  "pir_during_long_operation": 0,
+  "limits": "VCD timestamps in simulator time; D1 includes export or real flash calls; check raw records for truncated buffer and startup initial levels. PIR marker is handled poll, not necessarily LED."
+}

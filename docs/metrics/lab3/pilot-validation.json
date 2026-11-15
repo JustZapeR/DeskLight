@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-28T19:40:45.396003+02:00",
+  "version": "tree=1566c431bab0fc792de1316479dd7c4d8bf52e4f417d96074a78498e0ff7b114",
+  "elf_sha256": "fccea575815ecbb035e43b3ca73875f98e8fd0ae730ae54fd8d6f95f9457cfd4",
+  "vcd_sha256": "a2212d4529105994922db8545df228a7ac334c57403cf02b0313b7b0694e2465",
+  "duration_checks": {
+    "pilot01": "timeout 180s host, MCU t4508..12759, incomplete",
+    "pilot02": "duration condition passed t27760..58718; timing validity failed"
+  },
+  "timing_valid": false,
+  "evidence": {
+    "control_max_us": 4294901814,
+    "control_signed_delta": -65482,
+    "loop_max_us": 4294901857,
+    "loop_signed_delta": -65439,
+    "load_task_permille": 676953,
+    "save_result": "OK/readback CRC seq1; page-wide FF not yet checked",
+    "journal_damaged_on_start": 128
+  },
+  "interpretation": "A backward timer step invalidates all TIM3 duration/load/jitter maxima from this version; underlying UIF/CNT model order is not yet proven. Physical GPIO VCD timestamps remain raw evidence, not final S1/S2/S3."
+}

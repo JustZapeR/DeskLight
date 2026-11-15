@@ -1,0 +1,16 @@
+{"host_monotonic_s": 0.0007339160000000011, "last_mcu_ms": 0, "command": "metrics reset"}
+{"host_monotonic_s": 0.301198791, "last_mcu_ms": 10509, "command": "stats"}
+{"host_monotonic_s": 0.301280208, "last_mcu_ms": 10509, "command": "journal"}
+{"host_monotonic_s": 60.298355083, "last_mcu_ms": 70509, "command": "stats"}
+{"host_monotonic_s": 130.63803258299998, "last_mcu_ms": 130509, "command": "stats"}
+{"host_monotonic_s": 130.63846375, "last_mcu_ms": 130509, "command": "journal"}
+{"host_monotonic_s": 190.63497795799998, "last_mcu_ms": 190509, "command": "stats"}
+{"host_monotonic_s": 253.20687545799998, "last_mcu_ms": 250509, "command": "stats"}
+{"host_monotonic_s": 253.207291458, "last_mcu_ms": 250509, "command": "journal"}
+{"host_monotonic_s": 313.249516375, "last_mcu_ms": 310509, "command": "stats"}
+{"host_monotonic_s": 313.249866, "last_mcu_ms": 310509, "command": "mode adjust"}
+{"host_monotonic_s": 342.803590708, "last_mcu_ms": 315578, "command": "zero"}
+{"host_monotonic_s": 347.817014208, "last_mcu_ms": 320578, "command": "mode auto"}
+{"host_monotonic_s": 397.96757475, "last_mcu_ms": 370643, "command": "stats"}
+{"host_monotonic_s": 397.967739958, "last_mcu_ms": 370643, "command": "journal"}
+{"host_monotonic_s": 457.96750199999997, "last_mcu_ms": 430643, "command": "stats"}

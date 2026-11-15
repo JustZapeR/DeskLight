@@ -1,0 +1,4 @@
+{"host_monotonic_s": 0.00047837499999997535, "last_mcu_ms": 0, "command": "metrics reset"}
+{"host_monotonic_s": 0.5756001249999999, "last_mcu_ms": 4508, "command": "stats"}
+{"host_monotonic_s": 5.576402625, "last_mcu_ms": 9508, "command": "fault imu on"}
+{"host_monotonic_s": 8.629530291, "last_mcu_ms": 12557, "command": "fault imu off"}

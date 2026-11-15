@@ -1,0 +1,395 @@
+{
+  "source": "docs/metrics/lab3/pilot-02/uart.raw",
+  "rows": [
+    {
+      "type": "STAT",
+      "name": "pir",
+      "n": "38",
+      "min_us": "24",
+      "avg_us": "27",
+      "max_us": "28",
+      "jitter_min": "-24",
+      "jitter_max": "82",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "adc",
+      "n": "7",
+      "min_us": "239",
+      "avg_us": "241",
+      "max_us": "243",
+      "jitter_min": "-55",
+      "jitter_max": "54",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "imu",
+      "n": "7",
+      "min_us": "2650",
+      "avg_us": "2652",
+      "max_us": "2654",
+      "jitter_min": "-54",
+      "jitter_max": "54",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "control",
+      "n": "7325",
+      "min_us": "47",
+      "avg_us": "50",
+      "max_us": "3849",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "command",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "export",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "flash",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "loop",
+      "n": "7325",
+      "min_us": "88",
+      "avg_us": "94",
+      "max_us": "3893",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "pir_latency",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "init",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "LOAD",
+      "t_us": "27808607",
+      "window_us": "794533",
+      "task_permille": "491",
+      "awake_pct": "100",
+      "stack_used": "1376",
+      "stack_reserve": "4096",
+      "heap_sbrk": "0",
+      "rx_drop": "0",
+      "ore": "0",
+      "tx_drop": "0",
+      "rx_peak": "1",
+      "tx_peak": "1092",
+      "coalesced": "0"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "10",
+      "received_us": "27788815",
+      "begin_us": "27789046",
+      "enqueue_done_us": "27812826"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "6",
+      "received_us": "32789373",
+      "begin_us": "32789627",
+      "enqueue_done_us": "32790861"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "7",
+      "received_us": "35847705",
+      "begin_us": "35847947",
+      "enqueue_done_us": "35849181"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "17",
+      "received_us": "40047746",
+      "begin_us": "40047951",
+      "enqueue_done_us": "40049184"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "18",
+      "received_us": "42539658",
+      "begin_us": "42539931",
+      "enqueue_done_us": "42541169"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "5",
+      "received_us": "46747636",
+      "begin_us": "46747856",
+      "enqueue_done_us": "46748634"
+    },
+    {
+      "type": "SAVE",
+      "t_us": "50738923",
+      "result": "OK",
+      "seq": "1",
+      "elapsed_us": "2794",
+      "hal_error": "0"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "13",
+      "received_us": "50738753",
+      "begin_us": "50738913",
+      "enqueue_done_us": "50743048"
+    },
+    {
+      "type": "JOURNAL",
+      "seq": "1",
+      "valid": "1",
+      "damaged": "128",
+      "active_ms": "0",
+      "dim_ms": "0"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "14",
+      "received_us": "53739043",
+      "begin_us": "53739237",
+      "enqueue_done_us": "53740324"
+    },
+    {
+      "type": "STAT",
+      "name": "pir",
+      "n": "1585",
+      "min_us": "24",
+      "avg_us": "27",
+      "max_us": "30",
+      "jitter_min": "-6819",
+      "jitter_max": "20239",
+      "skipped": "1",
+      "deadline": "1"
+    },
+    {
+      "type": "STAT",
+      "name": "adc",
+      "n": "317",
+      "min_us": "239",
+      "avg_us": "242",
+      "max_us": "245",
+      "jitter_min": "-6556",
+      "jitter_max": "6532",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "imu",
+      "n": "317",
+      "min_us": "18",
+      "avg_us": "2189",
+      "max_us": "2662",
+      "jitter_min": "-3193",
+      "jitter_max": "3530",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "control",
+      "n": "295469",
+      "min_us": "47",
+      "avg_us": "72731",
+      "max_us": "4294901814",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "command",
+      "n": "8",
+      "min_us": "765",
+      "avg_us": "4327",
+      "max_us": "23769",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "export",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "flash",
+      "n": "1",
+      "min_us": "2794",
+      "avg_us": "2794",
+      "max_us": "2794",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "loop",
+      "n": "295469",
+      "min_us": "88",
+      "avg_us": "43704",
+      "max_us": "4294901857",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "pir_latency",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "STAT",
+      "name": "init",
+      "n": "0",
+      "min_us": "0",
+      "avg_us": "0",
+      "max_us": "0",
+      "jitter_min": "0",
+      "jitter_max": "0",
+      "skipped": "0",
+      "deadline": "0"
+    },
+    {
+      "type": "LOAD",
+      "t_us": "58760396",
+      "window_us": "31746322",
+      "task_permille": "676953",
+      "awake_pct": "100",
+      "stack_used": "1400",
+      "stack_reserve": "4096",
+      "heap_sbrk": "0",
+      "rx_drop": "0",
+      "ore": "0",
+      "tx_drop": "0",
+      "rx_peak": "2",
+      "tx_peak": "1350",
+      "coalesced": "0"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "10",
+      "received_us": "58738816",
+      "begin_us": "58739067",
+      "enqueue_done_us": "58764794"
+    },
+    {
+      "type": "JOURNAL",
+      "seq": "1",
+      "valid": "1",
+      "damaged": "128",
+      "active_ms": "0",
+      "dim_ms": "0"
+    },
+    {
+      "type": "COMMAND",
+      "kind": "14",
+      "received_us": "58739511",
+      "begin_us": "58766751",
+      "enqueue_done_us": "58767832"
+    },
+    {
+      "type": "SAVE",
+      "t_us": "59999331",
+      "result": "OK",
+      "seq": "2",
+      "elapsed_us": "2781",
+      "hal_error": "0"
+    }
+  ],
+  "event_us": {
+    "n": 0,
+    "status": "not measured"
+  },
+  "command_enqueue_us": {
+    "n": 10,
+    "min": 998,
+    "avg": 9079.7,
+    "max": 28321,
+    "p99": 28321
+  },
+  "export_us": {
+    "n": 0,
+    "status": "not measured"
+  },
+  "limits": "command enqueue is not wire reply; timestamps are MCU time; stats may be absent after TX drop"
+}

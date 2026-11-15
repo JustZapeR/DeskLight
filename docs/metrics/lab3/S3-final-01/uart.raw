@@ -1,0 +1,1597 @@
+METRICS reset
+STATUS t=9509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+BUILD base=2b6659f7746d tree=c26a59c460911c2e691ed9ab4335fe250ac6bde2b2efe9431ac8a830be848395
+STAT name=pir n=8 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=adc n=1 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=imu n=1 min_us=3000 avg_us=3000 max_us=3000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=control n=1703 min_us=0 avg_us=52 max_us=3000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=export n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=loop n=1703 min_us=0 avg_us=96 max_us=3000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=init n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+LOAD t_us=9558000 window_us=193000 task_permille=unavailable awake_pct=100 stack_used=1376 stack_reserve=4096 heap_sbrk=0 rx_drop=0 ore=0 tx_drop=0 rx_peak=1 tx_peak=1071 coalesced=0
+COMMAND kind=11 received_us=9539000 begin_us=9539000 enqueue_done_us=9562000
+STATUS t=10509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=10516000 react_us=10525000 delay_us=9000
+STATUS t=11509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=12509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=13509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=14509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=15509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=16509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=17509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=17529000 react_us=17545000 delay_us=16000
+STATUS t=18509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=19509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=20509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=21509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=22509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=23509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=24509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=24542000 react_us=24545000 delay_us=3000
+STATUS t=25509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=26509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=27509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=28509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=29509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=30509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=31509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=31555000 react_us=31565000 delay_us=10000
+STATUS t=32509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=33509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=34509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=35509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=36509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=37509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=38509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=38569000 react_us=38585000 delay_us=16000
+STATUS t=39509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=40509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=41509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=42509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=43509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=44509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=45509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=45582000 react_us=45585000 delay_us=3000
+STATUS t=46509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=47509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=48509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=49509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=50509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=51509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=52509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=52595000 react_us=52605000 delay_us=10000
+STATUS t=53509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=54509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=55509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=56509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=57509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=58509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=59509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=59608000 react_us=59625000 delay_us=17000
+SAVE t_us=60001000 result=ERROR seq=0 elapsed_us=1000 hal_error=0
+STATUS t=60509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=61509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=62509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=63509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=64509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=65509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=66509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=66621000 react_us=66625000 delay_us=4000
+STATUS t=67509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=68509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=69509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+BUILD base=2b6659f7746d tree=c26a59c460911c2e691ed9ab4335fe250ac6bde2b2efe9431ac8a830be848395
+STAT name=pir n=3008 min_us=0 avg_us=2 max_us=1000 jitter_min=-19000 jitter_max=19000 skipped=0 deadline=0
+STAT name=adc n=601 min_us=0 avg_us=59 max_us=1000 jitter_min=-2000 jitter_max=2000 skipped=0 deadline=0
+STAT name=imu n=601 min_us=2000 avg_us=2307 max_us=3000 jitter_min=-1000 jitter_max=1000 skipped=0 deadline=0
+STAT name=control n=592315 min_us=0 avg_us=52 max_us=4000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=command n=1 min_us=23000 avg_us=23000 max_us=23000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=export n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=flash n=1 min_us=1000 avg_us=1000 max_us=1000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=loop n=592315 min_us=0 avg_us=91 max_us=25000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=pir_latency n=9 min_us=3000 avg_us=9777 max_us=17000 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+STAT name=init n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0
+LOAD t_us=69562000 window_us=60197000 task_permille=unavailable awake_pct=100 stack_used=1400 stack_reserve=4096 heap_sbrk=0 rx_drop=0 ore=0 tx_drop=0 rx_peak=1 tx_peak=1333 coalesced=0
+COMMAND kind=11 received_us=69540000 begin_us=69541000 enqueue_done_us=69566000
+STATUS t=70509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=71509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=72509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+STATUS t=73509 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+EVENT edge_us=73634000 react_us=73645000 delay_us=11000
+STATUS t=74509 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+METRICS reset
+WORK second_ms=11001 active_ms=7492 dim_work_ms=7492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=12001 active_ms=8492 dim_work_ms=8492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=13001 active_ms=9492 dim_work_ms=9492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=14001 active_ms=10492 dim_work_ms=10492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=15001 active_ms=11492 dim_work_ms=11492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=16001 active_ms=12492 dim_work_ms=12492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=17001 active_ms=13492 dim_work_ms=13492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=18001 active_ms=14492 dim_work_ms=14492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=19001 active_ms=15492 dim_work_ms=15492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+EXPORT t_us=74541000 rows=64 bytes=6714 elapsed_us=740000 end_us=75281000
+COMMAND kind=13 received_us=74541000 begin_us=74541000 enqueue_done_us=75283000
+STATUS t=75287 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+REPLY t=75291 mode auto ok
+STATUS t=75291 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=74542000 begin_us=75291000 enqueue_done_us=75295000
+STATUS t=75296 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=75301 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=75343 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+REPLY t=75544 mode auto ok
+STATUS t=75544 mode=idle pir=1 pir_valid=1 raw=4063 avg=3250.4 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=75541000 begin_us=75544000 enqueue_done_us=75548000
+STATUS t=75550 mode=idle pir=1 pir_valid=1 raw=4063 avg=3250.4 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=75561 mode=active pir=1 pir_valid=1 raw=4063 avg=3250.4 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=75644 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+WORK second_ms=12001 active_ms=8492 dim_work_ms=8492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=13001 active_ms=9492 dim_work_ms=9492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=14001 active_ms=10492 dim_work_ms=10492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=15001 active_ms=11492 dim_work_ms=11492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=16001 active_ms=12492 dim_work_ms=12492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=17001 active_ms=13492 dim_work_ms=13492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=18001 active_ms=14492 dim_work_ms=14492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=19001 active_ms=15492 dim_work_ms=15492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=75840000 rows=64 bytes=6719 elapsed_us=739000 end_us=76579000
+COMMAND kind=13 received_us=75840000 begin_us=75840000 enqueue_done_us=76581000
+STATUS t=76585 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+REPLY t=76589 mode auto ok
+STATUS t=76589 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=76540000 begin_us=76589000 enqueue_done_us=76593000
+STATUS t=76595 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=76601 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=76643 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=76944 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+WORK second_ms=13001 active_ms=9492 dim_work_ms=9492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=14001 active_ms=10492 dim_work_ms=10492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=15001 active_ms=11492 dim_work_ms=11492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=16001 active_ms=12492 dim_work_ms=12492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=17001 active_ms=13492 dim_work_ms=13492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=18001 active_ms=14492 dim_work_ms=14492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=19001 active_ms=15492 dim_work_ms=15492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=77149000 rows=64 bytes=6724 elapsed_us=740000 end_us=77889000
+COMMAND kind=13 received_us=77149000 begin_us=77149000 enqueue_done_us=77891000
+STATUS t=77895 mode=active pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+REPLY t=77899 mode auto ok
+STATUS t=77899 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=77549000 begin_us=77899000 enqueue_done_us=77903000
+STATUS t=77905 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=77943 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=78244 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+WORK second_ms=14001 active_ms=10492 dim_work_ms=10492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=15001 active_ms=11492 dim_work_ms=11492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=16001 active_ms=12492 dim_work_ms=12492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=17001 active_ms=13492 dim_work_ms=13492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=18001 active_ms=14492 dim_work_ms=14492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=19001 active_ms=15492 dim_work_ms=15492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=78449000 rows=64 bytes=6729 elapsed_us=741000 end_us=79190000
+COMMAND kind=13 received_us=78449000 begin_us=78449000 enqueue_done_us=79192000
+STATUS t=79196 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+REPLY t=79200 mode auto ok
+STATUS t=79200 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=78549000 begin_us=79200000 enqueue_done_us=79204000
+STATUS t=79244 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=79543 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+REPLY t=79550 mode auto ok
+STATUS t=79550 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=79549000 begin_us=79550000 enqueue_done_us=79554000
+WORK second_ms=15001 active_ms=11492 dim_work_ms=11492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=16001 active_ms=12492 dim_work_ms=12492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=17001 active_ms=13492 dim_work_ms=13492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=18001 active_ms=14492 dim_work_ms=14492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=19001 active_ms=15492 dim_work_ms=15492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=79749000 rows=64 bytes=6732 elapsed_us=741000 end_us=80490000
+COMMAND kind=13 received_us=79749000 begin_us=79749000 enqueue_done_us=80492000
+STATUS t=80496 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=80543 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+REPLY t=80557 mode auto ok
+STATUS t=80557 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=80557000 begin_us=80557000 enqueue_done_us=80562000
+EVENT edge_us=80647000 react_us=80661000 delay_us=14000
+STATUS t=80662 mode=active pir=1 pir_valid=1 raw=4063 avg=2437.8 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=80844 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+WORK second_ms=16001 active_ms=12492 dim_work_ms=12492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=17001 active_ms=13492 dim_work_ms=13492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=18001 active_ms=14492 dim_work_ms=14492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=19001 active_ms=15492 dim_work_ms=15492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=81057000 rows=64 bytes=6735 elapsed_us=741000 end_us=81798000
+COMMAND kind=13 received_us=81057000 begin_us=81057000 enqueue_done_us=81800000
+STATUS t=81804 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+REPLY t=81808 mode auto ok
+STATUS t=81808 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=81557000 begin_us=81808000 enqueue_done_us=81812000
+STATUS t=81814 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=81821 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=81843 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=82144 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+WORK second_ms=17001 active_ms=13492 dim_work_ms=13492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=18001 active_ms=14492 dim_work_ms=14492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=19001 active_ms=15492 dim_work_ms=15492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=82358000 rows=64 bytes=6738 elapsed_us=742000 end_us=83100000
+COMMAND kind=13 received_us=82358000 begin_us=82358000 enqueue_done_us=83101000
+STATUS t=83106 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+REPLY t=83109 mode auto ok
+STATUS t=83109 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=82558000 begin_us=83109000 enqueue_done_us=83113000
+STATUS t=83115 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=83121 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=83143 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=83444 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+REPLY t=83566 mode auto ok
+STATUS t=83566 mode=idle pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=83566000 begin_us=83566000 enqueue_done_us=83571000
+STATUS t=83572 mode=idle pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=83581 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+WORK second_ms=18001 active_ms=14492 dim_work_ms=14492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=19001 active_ms=15492 dim_work_ms=15492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=83657000 rows=64 bytes=6741 elapsed_us=743000 end_us=84400000
+COMMAND kind=13 received_us=83657000 begin_us=83657000 enqueue_done_us=84401000
+STATUS t=84406 mode=active pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=84443 mode=active pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+REPLY t=84566 mode auto ok
+STATUS t=84566 mode=idle pir=0 pir_valid=1 raw=4063 avg=2437.8 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=84566000 begin_us=84566000 enqueue_done_us=84571000
+STATUS t=84572 mode=idle pir=0 pir_valid=1 raw=4063 avg=2437.8 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=84744 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+WORK second_ms=19001 active_ms=15492 dim_work_ms=15492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=84958000 rows=64 bytes=6744 elapsed_us=742000 end_us=85700000
+COMMAND kind=13 received_us=84958000 begin_us=84958000 enqueue_done_us=85702000
+STATUS t=85706 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+REPLY t=85710 mode auto ok
+STATUS t=85710 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=85566000 begin_us=85710000 enqueue_done_us=85714000
+STATUS t=85744 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=86044 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+WORK second_ms=20001 active_ms=16492 dim_work_ms=16492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=86265000 rows=64 bytes=6747 elapsed_us=744000 end_us=87009000
+COMMAND kind=13 received_us=86265000 begin_us=86265000 enqueue_done_us=87010000
+STATUS t=87014 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+REPLY t=87018 mode auto ok
+STATUS t=87018 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=86574000 begin_us=87018000 enqueue_done_us=87022000
+STATUS t=87043 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=1
+STATUS t=87047 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=87343 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+WORK second_ms=21001 active_ms=17491 dim_work_ms=17491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=87565000 rows=64 bytes=6750 elapsed_us=744000 end_us=88309000
+COMMAND kind=13 received_us=87565000 begin_us=87565000 enqueue_done_us=88311000
+EVENT edge_us=87661000 react_us=88312000 delay_us=651000
+STATUS t=88316 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+REPLY t=88320 mode auto ok
+STATUS t=88320 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=87574000 begin_us=88320000 enqueue_done_us=88324000
+STATUS t=88343 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+REPLY t=88583 mode auto ok
+STATUS t=88583 mode=idle pir=1 pir_valid=1 raw=4063 avg=3250.4 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=88582000 begin_us=88583000 enqueue_done_us=88587000
+STATUS t=88589 mode=idle pir=1 pir_valid=1 raw=4063 avg=3250.4 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=88601 mode=active pir=1 pir_valid=1 raw=4063 avg=3250.4 light_valid=0 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0
+STATUS t=88644 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=0.000 imu_valid=1 norm_mg=1000 need_light=1 tilt=0 fault=0
+WORK second_ms=22001 active_ms=18492 dim_work_ms=18492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=88316 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=88866000 rows=64 bytes=6753 elapsed_us=744000 end_us=89610000
+COMMAND kind=13 received_us=88866000 begin_us=88866000 enqueue_done_us=89612000
+STATUS t=89616 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+REPLY t=89620 mode auto ok
+STATUS t=89620 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=89582000 begin_us=89620000 enqueue_done_us=89624000
+STATUS t=89643 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+STATUS t=89943 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=1 tilt=0 fault=0
+WORK second_ms=23001 active_ms=19492 dim_work_ms=19492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=88316 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=89616 active_ms=79466 dim_work_ms=77511 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=90175000 rows=64 bytes=6756 elapsed_us=744000 end_us=90919000
+COMMAND kind=13 received_us=90174000 begin_us=90175000 enqueue_done_us=90921000
+STATUS t=90925 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+REPLY t=90929 mode auto ok
+STATUS t=90929 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=90591000 begin_us=90929000 enqueue_done_us=90933000
+STATUS t=90934 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+STATUS t=90943 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+STATUS t=91243 mode=active pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=1 tilt=0 fault=0
+WORK second_ms=24001 active_ms=20492 dim_work_ms=20492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=88316 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=89616 active_ms=79466 dim_work_ms=77511 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=90925 active_ms=80766 dim_work_ms=78493 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=91475000 rows=64 bytes=6759 elapsed_us=745000 end_us=92220000
+COMMAND kind=13 received_us=91474000 begin_us=91475000 enqueue_done_us=92221000
+STATUS t=92225 mode=active pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+REPLY t=92229 mode auto ok
+STATUS t=92229 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=91591000 begin_us=92229000 enqueue_done_us=92233000
+STATUS t=92235 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+STATUS t=92243 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+STATUS t=92543 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+REPLY t=92599 mode auto ok
+STATUS t=92599 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=92599000 begin_us=92599000 enqueue_done_us=92603000
+WORK second_ms=25001 active_ms=21492 dim_work_ms=21492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=88316 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=89616 active_ms=79466 dim_work_ms=77511 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=90925 active_ms=80766 dim_work_ms=78493 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=92225 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=92775000 rows=64 bytes=6762 elapsed_us=745000 end_us=93520000
+COMMAND kind=13 received_us=92774000 begin_us=92775000 enqueue_done_us=93521000
+STATUS t=93526 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+STATUS t=93543 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+REPLY t=93599 mode auto ok
+STATUS t=93599 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=93599000 begin_us=93599000 enqueue_done_us=93603000
+STATUS t=93843 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+WORK second_ms=26001 active_ms=22492 dim_work_ms=22492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=88316 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=89616 active_ms=79466 dim_work_ms=77511 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=90925 active_ms=80766 dim_work_ms=78493 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=92225 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=93526 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=94083000 rows=64 bytes=6765 elapsed_us=745000 end_us=94828000
+COMMAND kind=13 received_us=94083000 begin_us=94083000 enqueue_done_us=94830000
+EVENT edge_us=94674000 react_us=94832000 delay_us=158000
+STATUS t=94836 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+REPLY t=94839 mode auto ok
+STATUS t=94839 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=94607000 begin_us=94839000 enqueue_done_us=94843000
+STATUS t=94848 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+STATUS t=95143 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=1 tilt=0 fault=0
+WORK second_ms=27001 active_ms=23492 dim_work_ms=23492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=88316 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=89616 active_ms=79466 dim_work_ms=77511 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=90925 active_ms=80766 dim_work_ms=78493 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=92225 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=93526 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=94836 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=95383000 rows=64 bytes=6768 elapsed_us=746000 end_us=96129000
+COMMAND kind=13 received_us=95383000 begin_us=95383000 enqueue_done_us=96130000
+STATUS t=96135 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+REPLY t=96138 mode auto ok
+STATUS t=96138 mode=idle pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=95608000 begin_us=96138000 enqueue_done_us=96142000
+STATUS t=96147 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+STATUS t=96443 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=1 tilt=0 fault=0
+REPLY t=96608 mode auto ok
+STATUS t=96608 mode=idle pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=96608000 begin_us=96608000 enqueue_done_us=96612000
+STATUS t=96614 mode=idle pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+STATUS t=96621 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=1 tilt=0 fault=0
+WORK second_ms=28001 active_ms=24492 dim_work_ms=24492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=88316 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=89616 active_ms=79466 dim_work_ms=77511 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=90925 active_ms=80766 dim_work_ms=78493 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=92225 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=93526 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=94836 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=96135 active_ms=83335 dim_work_ms=80467 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=96682000 rows=64 bytes=6771 elapsed_us=747000 end_us=97429000
+COMMAND kind=13 received_us=96682000 begin_us=96682000 enqueue_done_us=97430000
+STATUS t=97435 mode=active pir=1 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+STATUS t=97443 mode=active pir=1 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+REPLY t=97617 mode auto ok
+STATUS t=97617 mode=idle pir=1 pir_valid=1 raw=4063 avg=2437.8 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=97616000 begin_us=97616000 enqueue_done_us=97621000
+STATUS t=97743 mode=active pir=1 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=1 tilt=0 fault=0
+WORK second_ms=29001 active_ms=25492 dim_work_ms=25492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=88316 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=89616 active_ms=79466 dim_work_ms=77511 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=90925 active_ms=80766 dim_work_ms=78493 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=92225 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=93526 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=94836 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=96135 active_ms=83335 dim_work_ms=80467 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=97435 active_ms=84610 dim_work_ms=81446 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=97991000 rows=64 bytes=6774 elapsed_us=747000 end_us=98738000
+COMMAND kind=13 received_us=97991000 begin_us=97991000 enqueue_done_us=98740000
+STATUS t=98744 mode=active pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+REPLY t=98748 mode auto ok
+STATUS t=98748 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=98616000 begin_us=98748000 enqueue_done_us=98752000
+STATUS t=98753 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+STATUS t=98843 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+STATUS t=99143 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+WORK second_ms=30001 active_ms=26492 dim_work_ms=26492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=32001 active_ms=28492 dim_work_ms=28492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=33001 active_ms=29492 dim_work_ms=29492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=34001 active_ms=30492 dim_work_ms=30492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=35001 active_ms=31492 dim_work_ms=31492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=36001 active_ms=32492 dim_work_ms=32492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=37001 active_ms=33492 dim_work_ms=33492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=38001 active_ms=34492 dim_work_ms=34492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=39001 active_ms=35492 dim_work_ms=35492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=40001 active_ms=36492 dim_work_ms=36492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=41001 active_ms=37492 dim_work_ms=37492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=42001 active_ms=38492 dim_work_ms=38492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=43001 active_ms=39492 dim_work_ms=39492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=44001 active_ms=40492 dim_work_ms=40492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=45001 active_ms=41492 dim_work_ms=41492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=46001 active_ms=42492 dim_work_ms=42492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=47001 active_ms=43492 dim_work_ms=43492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=48001 active_ms=44492 dim_work_ms=44492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=49001 active_ms=45491 dim_work_ms=45491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=50001 active_ms=46492 dim_work_ms=46492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=51001 active_ms=47491 dim_work_ms=47491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=52001 active_ms=48491 dim_work_ms=48491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=53001 active_ms=49492 dim_work_ms=49492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=54001 active_ms=50492 dim_work_ms=50492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=55001 active_ms=51492 dim_work_ms=51492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=56001 active_ms=52492 dim_work_ms=52492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=57001 active_ms=53492 dim_work_ms=53492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=58001 active_ms=54492 dim_work_ms=54492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=59001 active_ms=55492 dim_work_ms=55492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=60001 active_ms=56492 dim_work_ms=56492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=61001 active_ms=57492 dim_work_ms=57492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=62001 active_ms=58491 dim_work_ms=58491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=63001 active_ms=59492 dim_work_ms=59492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=64001 active_ms=60492 dim_work_ms=60492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=65001 active_ms=61492 dim_work_ms=61492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=66001 active_ms=62492 dim_work_ms=62492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=67001 active_ms=63491 dim_work_ms=63491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=68001 active_ms=64492 dim_work_ms=64492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=69001 active_ms=65492 dim_work_ms=65492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=70001 active_ms=66492 dim_work_ms=66492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=71001 active_ms=67492 dim_work_ms=67492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=72001 active_ms=68492 dim_work_ms=68492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=73001 active_ms=69492 dim_work_ms=69492 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=74001 active_ms=70491 dim_work_ms=70491 avg_adc=4063 angle_tenth=0 unit=relative_not_lux
+WORK second_ms=75287 active_ms=71778 dim_work_ms=71778 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=76585 active_ms=73045 dim_work_ms=72719 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=77895 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=79196 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=80496 active_ms=74339 dim_work_ms=73670 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=81804 active_ms=75481 dim_work_ms=74630 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=83106 active_ms=76765 dim_work_ms=75591 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=84406 active_ms=78035 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=85706 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=87014 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=88316 active_ms=78195 dim_work_ms=76539 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=89616 active_ms=79466 dim_work_ms=77511 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=90925 active_ms=80766 dim_work_ms=78493 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=92225 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=93526 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=94836 active_ms=82048 dim_work_ms=79475 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=96135 active_ms=83335 dim_work_ms=80467 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=97435 active_ms=84610 dim_work_ms=81446 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+WORK second_ms=98744 active_ms=85913 dim_work_ms=82447 avg_adc=812 angle_tenth=65535 unit=relative_not_lux
+EXPORT t_us=99291000 rows=64 bytes=6777 elapsed_us=747000 end_us=100038000
+COMMAND kind=13 received_us=99291000 begin_us=99291000 enqueue_done_us=100040000
+STATUS t=100044 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+REPLY t=100048 mode auto ok
+STATUS t=100048 mode=idle pir=0 pir_valid=1 raw=4063 avg=812.6 light_valid=0 dark=1 angle=invalid imu_valid=0 norm_mg=1414 need_light=0 tilt=0 fault=1
+COMMAND kind=2 received_us=99616000 begin_us=100048000 enqueue_done_us=100052000
+STATUS t=100143 mode=idle pir=0 pir_valid=1 raw=4063 avg=1625.2 light_valid=0 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+STATUS t=100443 mode=idle pir=0 pir_valid=1 raw=4063 avg=4063.0 light_valid=1 dark=1 angle=invalid imu_valid=1 norm_mg=1414 need_light=0 tilt=0 fault=0
+WORK second_ms=31001 active_ms=27492 dim_work_ms=27492 avg_adcDeskLight ready base=2b6659f7746d tree=c26a59c460911c2e691ed9ab4335fe250ac6bde2b2efe9431ac8a830be848395 timer=SysTick_1ms cpu=48MHz
+STATUS t=1 mode=idle pir=0 pir_valid=0 raw=0 avg=0.0 light_valid=0 dark=0 angle=invalid imu_valid=0 norm_mg=0 need_light=0 tilt=0 fault=0
+REPLY t=31 mode auto ok
+STATUS t=31 mode=idle pir=0 pir_valid=0 raw=0 avg=0.0 light_valid=0 dark=0 angle=invalid imu_valid=0 norm_mg=0 need_light=0 tilt=0 fault=0
+COMMAND kind=2 received_us=30000 begin_us=31000 enqueue_done_us=34000
+SELFTEST device=MPU6050 result=OK address=68 id=68
+SELFTEST device=LDR result=ADC_READY
+SELFTEST device=PIR result=GPIO_READABLE

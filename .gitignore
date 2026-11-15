@@ -11,3 +11,5 @@ firmware/Board/build_id.h
 **/report-source/
 /docs/lab_2/report.*
 !/docs/lab_2/report.pdf
+
+firmware/build-*/

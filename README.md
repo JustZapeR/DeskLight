@@ -36,3 +36,18 @@ main містить злиту ЛР1. ЛР2 продовжує її у feature/l
 Додано [задачі й часові контракти](docs/tasks.md), checkpoint тривалості active/dim_work у внутрішню flash, 64-секундну RAM-історію та UART history export. [Сценарії](tools/scenarios/README.md) і [baseline ЛР4](docs/baseline-lab4.md) підготовлено.
 
 ЛР3 ще проходить перевірку. Повторний pilot виявив дрейф TIM3 і відмову all-FF erase; [сирі записи](docs/metrics/lab3/regression-20261029/) збережено. Новий кандидат використовує SysTick з кроком 1 мс, має ARM та host перевірки і потребує нового Wokwi pilot. Короткі інтервали треба вимірювати за GPIO/VCD. Часового S2 і фінальних S1/S3 результатів поки немає. [Межі архітектури](docs/limitations.md) розділяють перевірені властивості коду та гіпотези.
+
+## ЛР4: FreeRTOS і порівняння
+
+Той самий Nucleo-C031C6 і Linux workflow: Ubuntu24.04, Docker, STM32 HAL, Wokwi. [Дизайн задач і виміряні межі](docs/rtos-design.md). FreeRTOS11.1.0 GCC/ARM_CM0 безMPU, tick1000Гц, статичні desk/work/idle та черга4IDs. FR і commands/logs збережено. Виміряний ELF SHA-256 `94b0360cc36e4fb296bf0c13d5aae80b5155b2f6db28bbeba8cdf603de615629`.
+
+S1 іOSрезультати не означають виконання всіх функцій: у S3 history дав64WORK безEXPORT; SAVE повертаєERROR. Оцінено три конфігурації зі змінами стека worker, IRQ priority та ISR notifications. У кінцевому варіанті desk продовжує роботу, проте export не завершується. [Парні результати й статуси FR](docs/comparison.md); повний звіт — у Lab04/Reports власника.
+
+
+## Звіти та виміряна прошивка
+
+- [ЛР3: фінальний звіт](docs/lab3-report.pdf)
+- [ЛР4: фінальний звіт](docs/lab4-report.pdf)
+- ЛР4: виміряна прошивка DeskLight для запуску у Wokwi ([конфігурація](wokwi.toml), [ELF](docs/firmware/lab4/firmware.elf), [HEX](docs/firmware/lab4/firmware.hex)).
+
+Великі історичні VCD збережено як `.vcd.gz`; перед відкриттям у логічному аналізаторі їх потрібно розпакувати.

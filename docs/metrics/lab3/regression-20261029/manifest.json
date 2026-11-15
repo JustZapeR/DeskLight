@@ -1,0 +1,23 @@
+{
+  "scenario": "fault",
+  "requested_mcu_seconds": 30,
+  "port": 42731,
+  "started_utc": "2026-10-29T11:19:42Z",
+  "head": "2b6659f7746da6e3dec2517e4c39e3503bbb6fb7",
+  "build_id": "#define DESKLIGHT_BUILD_ID \"base=2b6659f7746d tree=8976c45c58ca52433ac23e688e9a146ce59eba7d0ad9b29510b2437c4531cc0c\"\n",
+  "sha256": {
+    "firmware/build/firmware.elf": "fef1e07429e332f539e321ee5209c0faba0d2809db75761e128ccdca0002628e",
+    "firmware/build/firmware.hex": "f8658adde8c332adbbf6e7f39f7b10058d4e2c78087248547247a48dd155b560",
+    "firmware/build/firmware.bin": "050a99ae2fe55b2f5566bd4c653fec8ec6b7ac3cfc91934ed1c1c1a924834eff",
+    "diagram.json": "4b2b9a82054e9e5ec16eb2eec505f84762d84ea7d0f500595440ed17f8edc7bc",
+    "wokwi.toml": "70a5d732ffcc358142d9e4d73663d4cf4cd14683dc303ff252988bc6b21702fb",
+    "tools/record_session.py": "f2834c403ece00100acb1238c522d2c702accce6c3eb728cd5fd99fa8db63590"
+  },
+  "clock_policy": "STATUS t MCU milliseconds controls stop; host monotonic used for transport pacing only",
+  "completed": true,
+  "finished_utc": "2026-10-29T11:20:18Z",
+  "first_mcu_ms": 5195,
+  "last_mcu_ms": 35857,
+  "wall_seconds": 35.715089583,
+  "uart_sha256": "bb8e2f9ea304cc6bea62db7182603f9b036497d54ed352fe28f3ac7c480f51a9"
+}

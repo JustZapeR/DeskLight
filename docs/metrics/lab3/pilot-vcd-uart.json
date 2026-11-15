@@ -1,0 +1,2297 @@
+[
+  {
+    "start_ns": 12241875,
+    "end_ns": 24368681,
+    "text": "DeskLight ready base=2b6659f7746d tree=1566c431bab0fc792de1316479dd7c4d8bf52e4f417d96074a78498e0ff7b114 timer=TIM3_1MHz cpu=48MHz"
+  },
+  {
+    "start_ns": 24376525,
+    "end_ns": 37277531,
+    "text": "STATUS t=1 mode=idle pir=0 pir_valid=0 raw=0 avg=0.0 light_valid=0 dark=0 angle=invalid imu_valid=0 norm_mg=0 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 107363875,
+    "end_ns": 115204481,
+    "text": "SELFTEST device=MPU6050 result=OK address=68 id=68"
+  },
+  {
+    "start_ns": 115219075,
+    "end_ns": 119067431,
+    "text": "SELFTEST device=LDR result=ADC_READY"
+  },
+  {
+    "start_ns": 119082025,
+    "end_ns": 123335756,
+    "text": "SELFTEST device=PIR result=GPIO_READABLE"
+  },
+  {
+    "start_ns": 215418375,
+    "end_ns": 230420056,
+    "text": "STATUS t=208 mode=idle pir=0 pir_valid=1 raw=1001 avg=400.4 light_valid=0 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 515541375,
+    "end_ns": 530647781,
+    "text": "STATUS t=508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 1515540800,
+    "end_ns": 1530744531,
+    "text": "STATUS t=1508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 2515556950,
+    "end_ns": 2530761081,
+    "text": "STATUS t=2508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 3515578125,
+    "end_ns": 3530782906,
+    "text": "STATUS t=3508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 3959933975,
+    "end_ns": 3961450381,
+    "text": "METRICS reset"
+  },
+  {
+    "start_ns": 4515138050,
+    "end_ns": 4530348081,
+    "text": "STATUS t=4508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 4559293625,
+    "end_ns": 4571922856,
+    "text": "BUILD base=2b6659f7746d tree=1566c431bab0fc792de1316479dd7c4d8bf52e4f417d96074a78498e0ff7b114"
+  },
+  {
+    "start_ns": 4571937700,
+    "end_ns": 4582149106,
+    "text": "STAT name=pir n=28 min_us=24 avg_us=27 max_us=28 jitter_min=-64 jitter_max=79 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4582163950,
+    "end_ns": 4592547831,
+    "text": "STAT name=adc n=5 min_us=239 avg_us=241 max_us=243 jitter_min=-51 jitter_max=54 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4592562675,
+    "end_ns": 4603282631,
+    "text": "STAT name=imu n=5 min_us=2656 avg_us=2658 max_us=2662 jitter_min=-48 jitter_max=55 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4603299975,
+    "end_ns": 4613982531,
+    "text": "STAT name=control n=5422 min_us=47 avg_us=50 max_us=3822 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4613997375,
+    "end_ns": 4623903731,
+    "text": "STAT name=command n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4623918575,
+    "end_ns": 4633686131,
+    "text": "STAT name=export n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4633700975,
+    "end_ns": 4643403831,
+    "text": "STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4643418675,
+    "end_ns": 4653795956,
+    "text": "STAT name=loop n=5422 min_us=90 avg_us=94 max_us=3864 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4653810800,
+    "end_ns": 4667055531,
+    "text": "STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4667070375,
+    "end_ns": 4676634481,
+    "text": "STAT name=init n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 4676649325,
+    "end_ns": 4694605056,
+    "text": "LOAD t_us=4549680 window_us=593786 task_permille=486 awake_pct=100 stack_used=1360 stack_reserve=4096 heap_sbrk=0 rx_drop=0 ore=0 tx_drop=0 rx_peak=1 tx_peak=1092 coalesced=0"
+  },
+  {
+    "start_ns": 4694619900,
+    "end_ns": 4702589806,
+    "text": "COMMAND kind=10 received_us=4529952 begin_us=4530112 enqueue_done_us=4553833"
+  },
+  {
+    "start_ns": 5515062475,
+    "end_ns": 5530266156,
+    "text": "STATUS t=5508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 6515094400,
+    "end_ns": 6530300656,
+    "text": "STATUS t=6508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 7515030550,
+    "end_ns": 7530237031,
+    "text": "STATUS t=7508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 8515061475,
+    "end_ns": 8530271006,
+    "text": "STATUS t=8508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 9515000150,
+    "end_ns": 9530206381,
+    "text": "STATUS t=9508 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 9537407925,
+    "end_ns": 9544663481,
+    "text": "DIAGNOSTIC t=9531 forced_imu=1 forced_adc=0 paused_imu=0 paused_adc=0"
+  },
+  {
+    "start_ns": 9544678325,
+    "end_ns": 9552509881,
+    "text": "COMMAND kind=6 received_us=9530509 begin_us=9530758 enqueue_done_us=9531967"
+  },
+  {
+    "start_ns": 9563618875,
+    "end_ns": 9579483681,
+    "text": "STATUS t=9557 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 10563663775,
+    "end_ns": 10580536806,
+    "text": "STATUS t=10557 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 11563625450,
+    "end_ns": 11581217806,
+    "text": "STATUS t=11557 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 12563640625,
+    "end_ns": 12581384606,
+    "text": "STATUS t=12557 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 12595245450,
+    "end_ns": 12603653306,
+    "text": "DIAGNOSTIC t=12589 forced_imu=0 forced_adc=0 paused_imu=0 paused_adc=0"
+  },
+  {
+    "start_ns": 12603682900,
+    "end_ns": 12612986406,
+    "text": "COMMAND kind=7 received_us=12588225 begin_us=12588521 enqueue_done_us=12589740"
+  },
+  {
+    "start_ns": 12766600650,
+    "end_ns": 12781906731,
+    "text": "STATUS t=12759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 13766652525,
+    "end_ns": 13781958181,
+    "text": "STATUS t=13759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 14766700475,
+    "end_ns": 14782006056,
+    "text": "STATUS t=14759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 15766646650,
+    "end_ns": 15781953131,
+    "text": "STATUS t=15759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 16766695300,
+    "end_ns": 16782004031,
+    "text": "STATUS t=16759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 17766638475,
+    "end_ns": 17781944256,
+    "text": "STATUS t=17759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 18766684650,
+    "end_ns": 18781990281,
+    "text": "STATUS t=18759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 19766630300,
+    "end_ns": 19781935931,
+    "text": "STATUS t=19759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 20766677725,
+    "end_ns": 20781989581,
+    "text": "STATUS t=20759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 21766640900,
+    "end_ns": 21781949056,
+    "text": "STATUS t=21759 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 22766701800,
+    "end_ns": 22782009606,
+    "text": "STATUS t=22760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 23766763225,
+    "end_ns": 23782071131,
+    "text": "STATUS t=23760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 24766723900,
+    "end_ns": 24782035731,
+    "text": "STATUS t=24760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 25766688300,
+    "end_ns": 25781996606,
+    "text": "STATUS t=25760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 26766647475,
+    "end_ns": 26781955881,
+    "text": "STATUS t=26760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 27018113725,
+    "end_ns": 27019626881,
+    "text": "METRICS reset"
+  },
+  {
+    "start_ns": 27766606150,
+    "end_ns": 27781914756,
+    "text": "STATUS t=27760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 27821334500,
+    "end_ns": 27831000656,
+    "text": "BUILD base=2b6659f7746d tree=1566c431bab0fc792de1316479dd7c4d8bf52e4f417d96074a78498e0ff7b114"
+  },
+  {
+    "start_ns": 27831015500,
+    "end_ns": 27841226931,
+    "text": "STAT name=pir n=38 min_us=24 avg_us=27 max_us=28 jitter_min=-24 jitter_max=82 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27841241775,
+    "end_ns": 27851619131,
+    "text": "STAT name=adc n=7 min_us=239 avg_us=241 max_us=243 jitter_min=-55 jitter_max=54 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27851633975,
+    "end_ns": 27862359481,
+    "text": "STAT name=imu n=7 min_us=2650 avg_us=2652 max_us=2654 jitter_min=-54 jitter_max=54 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27862374325,
+    "end_ns": 27873059056,
+    "text": "STAT name=control n=7325 min_us=47 avg_us=50 max_us=3849 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27873073900,
+    "end_ns": 27882980406,
+    "text": "STAT name=command n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27882995250,
+    "end_ns": 27892760706,
+    "text": "STAT name=export n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27892778050,
+    "end_ns": 27902478581,
+    "text": "STAT name=flash n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27902493425,
+    "end_ns": 27912872956,
+    "text": "STAT name=loop n=7325 min_us=88 avg_us=94 max_us=3893 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27912887800,
+    "end_ns": 27926133081,
+    "text": "STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27926147925,
+    "end_ns": 27935709931,
+    "text": "STAT name=init n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 27935727100,
+    "end_ns": 27953782206,
+    "text": "LOAD t_us=27808607 window_us=794533 task_permille=491 awake_pct=100 stack_used=1376 stack_reserve=4096 heap_sbrk=0 rx_drop=0 ore=0 tx_drop=0 rx_peak=1 tx_peak=1092 coalesced=0"
+  },
+  {
+    "start_ns": 27953799550,
+    "end_ns": 27962074481,
+    "text": "COMMAND kind=10 received_us=27788815 begin_us=27789046 enqueue_done_us=27812826"
+  },
+  {
+    "start_ns": 28766654050,
+    "end_ns": 28781965931,
+    "text": "STATUS t=28760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 29766562975,
+    "end_ns": 29781871606,
+    "text": "STATUS t=29760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 30766570900,
+    "end_ns": 30781879481,
+    "text": "STATUS t=30760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 31766598550,
+    "end_ns": 31781906906,
+    "text": "STATUS t=31760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 32766503725,
+    "end_ns": 32781815356,
+    "text": "STATUS t=32760 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 32796373350,
+    "end_ns": 32803734006,
+    "text": "DIAGNOSTIC t=32790 forced_imu=1 forced_adc=0 paused_imu=0 paused_adc=0"
+  },
+  {
+    "start_ns": 32803748850,
+    "end_ns": 32811885306,
+    "text": "COMMAND kind=6 received_us=32789373 begin_us=32789627 enqueue_done_us=32790861"
+  },
+  {
+    "start_ns": 32821493575,
+    "end_ns": 32837758056,
+    "text": "STATUS t=32815 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 33821186250,
+    "end_ns": 33838403106,
+    "text": "STATUS t=33815 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 34821170925,
+    "end_ns": 34839107156,
+    "text": "STATUS t=34815 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 35821087575,
+    "end_ns": 35839173656,
+    "text": "STATUS t=35815 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 35854719875,
+    "end_ns": 35863127606,
+    "text": "DIAGNOSTIC t=35849 forced_imu=0 forced_adc=0 paused_imu=0 paused_adc=0"
+  },
+  {
+    "start_ns": 35863157200,
+    "end_ns": 35872460881,
+    "text": "COMMAND kind=7 received_us=35847705 begin_us=35847947 enqueue_done_us=35849181"
+  },
+  {
+    "start_ns": 36024817325,
+    "end_ns": 36040123206,
+    "text": "STATUS t=36018 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 37024870750,
+    "end_ns": 37040179956,
+    "text": "STATUS t=37018 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 38024815425,
+    "end_ns": 38040121681,
+    "text": "STATUS t=38018 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 39024880325,
+    "end_ns": 39040185981,
+    "text": "STATUS t=39018 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 40024835500,
+    "end_ns": 40040141031,
+    "text": "STATUS t=40018 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 40054729875,
+    "end_ns": 40062088056,
+    "text": "DIAGNOSTIC t=40049 forced_imu=0 forced_adc=0 paused_imu=1 paused_adc=0"
+  },
+  {
+    "start_ns": 40062102900,
+    "end_ns": 40070341006,
+    "text": "COMMAND kind=17 received_us=40047746 begin_us=40047951 enqueue_done_us=40049184"
+  },
+  {
+    "start_ns": 40523963350,
+    "end_ns": 40540116881,
+    "text": "STATUS t=40518 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 41523968275,
+    "end_ns": 41540840981,
+    "text": "STATUS t=41518 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 42524003425,
+    "end_ns": 42541599356,
+    "text": "STATUS t=42518 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=invalid imu_valid=0 norm_mg=1000 need_light=0 tilt=0 fault=1"
+  },
+  {
+    "start_ns": 42546737450,
+    "end_ns": 42555037231,
+    "text": "DIAGNOSTIC t=42541 forced_imu=0 forced_adc=0 paused_imu=0 paused_adc=0"
+  },
+  {
+    "start_ns": 42555065825,
+    "end_ns": 42564443106,
+    "text": "COMMAND kind=18 received_us=42539658 begin_us=42539931 enqueue_done_us=42541169"
+  },
+  {
+    "start_ns": 42724834750,
+    "end_ns": 42740144331,
+    "text": "STATUS t=42718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 43724900650,
+    "end_ns": 43740206481,
+    "text": "STATUS t=43718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 44724869325,
+    "end_ns": 44740174881,
+    "text": "STATUS t=44718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 45724836500,
+    "end_ns": 45740142206,
+    "text": "STATUS t=45718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 46724906150,
+    "end_ns": 46740215231,
+    "text": "STATUS t=46718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 46754178050,
+    "end_ns": 46758174306,
+    "text": "PROBE t=46749 address=69 result=ERROR"
+  },
+  {
+    "start_ns": 46758189150,
+    "end_ns": 46766325456,
+    "text": "COMMAND kind=5 received_us=46747636 begin_us=46747856 enqueue_done_us=46748634"
+  },
+  {
+    "start_ns": 47724875575,
+    "end_ns": 47740181156,
+    "text": "STATUS t=47718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 48724841500,
+    "end_ns": 48740147231,
+    "text": "STATUS t=48718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 49724513900,
+    "end_ns": 49740113681,
+    "text": "STATUS t=49718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 50724877825,
+    "end_ns": 50740187731,
+    "text": "STATUS t=50718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 50748616825,
+    "end_ns": 50755122131,
+    "text": "SAVE t_us=50738923 result=OK seq=1 elapsed_us=2794 hal_error=0"
+  },
+  {
+    "start_ns": 50755136975,
+    "end_ns": 50763414156,
+    "text": "COMMAND kind=13 received_us=50738753 begin_us=50738913 enqueue_done_us=50743048"
+  },
+  {
+    "start_ns": 51724816750,
+    "end_ns": 51740122181,
+    "text": "STATUS t=51718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 52724883900,
+    "end_ns": 52740190131,
+    "text": "STATUS t=52718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 53724844325,
+    "end_ns": 53740150756,
+    "text": "STATUS t=53718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 53745879900,
+    "end_ns": 53751571781,
+    "text": "JOURNAL seq=1 valid=1 damaged=128 active_ms=0 dim_ms=0"
+  },
+  {
+    "start_ns": 53751586625,
+    "end_ns": 53759861706,
+    "text": "COMMAND kind=14 received_us=53739043 begin_us=53739237 enqueue_done_us=53740324"
+  },
+  {
+    "start_ns": 54724848500,
+    "end_ns": 54740157506,
+    "text": "STATUS t=54718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 55724774150,
+    "end_ns": 55740116906,
+    "text": "STATUS t=55718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 56724875575,
+    "end_ns": 56740181431,
+    "text": "STATUS t=56718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 57724838500,
+    "end_ns": 57740144606,
+    "text": "STATUS t=57718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 58724903275,
+    "end_ns": 58740211181,
+    "text": "STATUS t=58718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 58770399950,
+    "end_ns": 58782997231,
+    "text": "BUILD base=2b6659f7746d tree=1566c431bab0fc792de1316479dd7c4d8bf52e4f417d96074a78498e0ff7b114"
+  },
+  {
+    "start_ns": 58783012075,
+    "end_ns": 58793904356,
+    "text": "STAT name=pir n=1585 min_us=24 avg_us=27 max_us=30 jitter_min=-6819 jitter_max=20239 skipped=1 deadline=1"
+  },
+  {
+    "start_ns": 58793919200,
+    "end_ns": 58804945856,
+    "text": "STAT name=adc n=317 min_us=239 avg_us=242 max_us=245 jitter_min=-6556 jitter_max=6532 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 58804960700,
+    "end_ns": 58816052356,
+    "text": "STAT name=imu n=317 min_us=18 avg_us=2189 max_us=2662 jitter_min=-3193 jitter_max=3530 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 58816067200,
+    "end_ns": 58830838731,
+    "text": "STAT name=control n=295469 min_us=47 avg_us=72731 max_us=4294901814 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 58830853575,
+    "end_ns": 58841677031,
+    "text": "STAT name=command n=8 min_us=765 avg_us=4327 max_us=23769 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 58841691875,
+    "end_ns": 58851459481,
+    "text": "STAT name=export n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 58851474325,
+    "end_ns": 58862095481,
+    "text": "STAT name=flash n=1 min_us=2794 avg_us=2794 max_us=2794 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 58862112825,
+    "end_ns": 58873610756,
+    "text": "STAT name=loop n=295469 min_us=88 avg_us=43704 max_us=4294901857 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 58873625600,
+    "end_ns": 58883938256,
+    "text": "STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 58883953100,
+    "end_ns": 58893517406,
+    "text": "STAT name=init n=0 min_us=0 avg_us=0 max_us=0 jitter_min=0 jitter_max=0 skipped=0 deadline=0"
+  },
+  {
+    "start_ns": 58893532250,
+    "end_ns": 58912097681,
+    "text": "LOAD t_us=58760396 window_us=31746322 task_permille=676953 awake_pct=100 stack_used=1400 stack_reserve=4096 heap_sbrk=0 rx_drop=0 ore=0 tx_drop=0 rx_peak=2 tx_peak=1350 coalesced=0"
+  },
+  {
+    "start_ns": 58912115025,
+    "end_ns": 58923323006,
+    "text": "COMMAND kind=10 received_us=58738816 begin_us=58739067 enqueue_done_us=58764794"
+  },
+  {
+    "start_ns": 58923337850,
+    "end_ns": 58929027481,
+    "text": "JOURNAL seq=1 valid=1 damaged=128 active_ms=0 dim_ms=0"
+  },
+  {
+    "start_ns": 58929042325,
+    "end_ns": 58937282456,
+    "text": "COMMAND kind=14 received_us=58739511 begin_us=58766751 enqueue_done_us=58767832"
+  },
+  {
+    "start_ns": 59724831575,
+    "end_ns": 59740136956,
+    "text": "STATUS t=59718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 60007337175,
+    "end_ns": 60013842606,
+    "text": "SAVE t_us=59999331 result=OK seq=2 elapsed_us=2781 hal_error=0"
+  },
+  {
+    "start_ns": 60724903750,
+    "end_ns": 60740211981,
+    "text": "STATUS t=60718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 61724873400,
+    "end_ns": 61740184931,
+    "text": "STATUS t=61718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 62724849575,
+    "end_ns": 62740157331,
+    "text": "STATUS t=62718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 63724821250,
+    "end_ns": 63740129206,
+    "text": "STATUS t=63718 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 64724892400,
+    "end_ns": 64740201006,
+    "text": "STATUS t=64719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 65724844075,
+    "end_ns": 65740155156,
+    "text": "STATUS t=65719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 66724895250,
+    "end_ns": 66740203006,
+    "text": "STATUS t=66719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 67724834150,
+    "end_ns": 67740142231,
+    "text": "STATUS t=67719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 68724879300,
+    "end_ns": 68740185131,
+    "text": "STATUS t=68719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 69724774750,
+    "end_ns": 69740123381,
+    "text": "STATUS t=69719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 70724848400,
+    "end_ns": 70740154631,
+    "text": "STATUS t=70719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 71724866050,
+    "end_ns": 71740172381,
+    "text": "STATUS t=71719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 72724880475,
+    "end_ns": 72740186156,
+    "text": "STATUS t=72719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 73724909150,
+    "end_ns": 73740219031,
+    "text": "STATUS t=73719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 74724831800,
+    "end_ns": 74740137506,
+    "text": "STATUS t=74719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 75724856975,
+    "end_ns": 75740162631,
+    "text": "STATUS t=75719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 76724873650,
+    "end_ns": 76740178631,
+    "text": "STATUS t=76719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 77724891300,
+    "end_ns": 77740200181,
+    "text": "STATUS t=77719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 78724770725,
+    "end_ns": 78740114356,
+    "text": "STATUS t=78719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 79724822400,
+    "end_ns": 79740127406,
+    "text": "STATUS t=79719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 80724835050,
+    "end_ns": 80740140681,
+    "text": "STATUS t=80719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 81724854725,
+    "end_ns": 81740164606,
+    "text": "STATUS t=81719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 82724872150,
+    "end_ns": 82740177881,
+    "text": "STATUS t=82719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 83724767050,
+    "end_ns": 83740110131,
+    "text": "STATUS t=83719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 84724845975,
+    "end_ns": 84740151731,
+    "text": "STATUS t=84719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 85724892900,
+    "end_ns": 85740201956,
+    "text": "STATUS t=85719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 86724859550,
+    "end_ns": 86740165356,
+    "text": "STATUS t=86719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 87724815225,
+    "end_ns": 87740120956,
+    "text": "STATUS t=87719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 88724878400,
+    "end_ns": 88740188481,
+    "text": "STATUS t=88719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 89724847800,
+    "end_ns": 89740153481,
+    "text": "STATUS t=89719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 90724516225,
+    "end_ns": 90740116131,
+    "text": "STATUS t=90719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 91724879400,
+    "end_ns": 91740185181,
+    "text": "STATUS t=91719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 92724841550,
+    "end_ns": 92740151256,
+    "text": "STATUS t=92719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 93724518475,
+    "end_ns": 93740117406,
+    "text": "STATUS t=93719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 94724881900,
+    "end_ns": 94740188131,
+    "text": "STATUS t=94719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 95724849800,
+    "end_ns": 95740155581,
+    "text": "STATUS t=95719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 96724815975,
+    "end_ns": 96740125481,
+    "text": "STATUS t=96719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 97724886150,
+    "end_ns": 97740192106,
+    "text": "STATUS t=97719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 98724852800,
+    "end_ns": 98740159181,
+    "text": "STATUS t=98719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 99724777225,
+    "end_ns": 99740120181,
+    "text": "STATUS t=99719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 100724895400,
+    "end_ns": 100740309131,
+    "text": "STATUS t=100719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 101724872050,
+    "end_ns": 101740281706,
+    "text": "STATUS t=101719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 102724847725,
+    "end_ns": 102740257706,
+    "text": "STATUS t=102719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 103724523400,
+    "end_ns": 103740226856,
+    "text": "STATUS t=103719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 104724891800,
+    "end_ns": 104740304431,
+    "text": "STATUS t=104719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 105724867225,
+    "end_ns": 105740277756,
+    "text": "STATUS t=105719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 106724839650,
+    "end_ns": 106740249906,
+    "text": "STATUS t=106719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 107724520800,
+    "end_ns": 107740224831,
+    "text": "STATUS t=107719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 108724898975,
+    "end_ns": 108740312356,
+    "text": "STATUS t=108719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 109724878650,
+    "end_ns": 109740288306,
+    "text": "STATUS t=109719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 110724859800,
+    "end_ns": 110740269456,
+    "text": "STATUS t=110719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 111724840225,
+    "end_ns": 111740250356,
+    "text": "STATUS t=111719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 112724783150,
+    "end_ns": 112740233831,
+    "text": "STATUS t=112719 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 113724893050,
+    "end_ns": 113740302881,
+    "text": "STATUS t=113720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 114724850475,
+    "end_ns": 114740260731,
+    "text": "STATUS t=114720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 115724899125,
+    "end_ns": 115740306581,
+    "text": "STATUS t=115720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 116724838550,
+    "end_ns": 116740248106,
+    "text": "STATUS t=116720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 117724876450,
+    "end_ns": 117740283831,
+    "text": "STATUS t=117720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 118724905125,
+    "end_ns": 118740312881,
+    "text": "STATUS t=118720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 119724843800,
+    "end_ns": 119740254706,
+    "text": "STATUS t=119720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 120006132675,
+    "end_ns": 120012739856,
+    "text": "SAVE t_us=119998106 result=OK seq=3 elapsed_us=2778 hal_error=0"
+  },
+  {
+    "start_ns": 120724899200,
+    "end_ns": 120740306831,
+    "text": "STATUS t=120720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 121724826125,
+    "end_ns": 121740233356,
+    "text": "STATUS t=121720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 122724873300,
+    "end_ns": 122740281056,
+    "text": "STATUS t=122720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 123724896950,
+    "end_ns": 123740308106,
+    "text": "STATUS t=123720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 124724787125,
+    "end_ns": 124740231181,
+    "text": "STATUS t=124720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 125724847550,
+    "end_ns": 125740255681,
+    "text": "STATUS t=125720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 126724877950,
+    "end_ns": 126740285731,
+    "text": "STATUS t=126720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 127724781375,
+    "end_ns": 127740228781,
+    "text": "STATUS t=127720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 128724842300,
+    "end_ns": 128740250231,
+    "text": "STATUS t=128720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 129724869700,
+    "end_ns": 129740276981,
+    "text": "STATUS t=129720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 130724907625,
+    "end_ns": 130740314981,
+    "text": "STATUS t=130720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 131724844800,
+    "end_ns": 131740255181,
+    "text": "STATUS t=131720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 132724893950,
+    "end_ns": 132740301356,
+    "text": "STATUS t=132720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 133724847625,
+    "end_ns": 133740254956,
+    "text": "STATUS t=133720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 134724523800,
+    "end_ns": 134740224631,
+    "text": "STATUS t=134720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 135724894450,
+    "end_ns": 135740304956,
+    "text": "STATUS t=135720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 136724868875,
+    "end_ns": 136740276431,
+    "text": "STATUS t=136720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 137724845800,
+    "end_ns": 137740253606,
+    "text": "STATUS t=137720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 138724524450,
+    "end_ns": 138740225031,
+    "text": "STATUS t=138720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 139724896875,
+    "end_ns": 139740308081,
+    "text": "STATUS t=139720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 140724874550,
+    "end_ns": 140740281906,
+    "text": "STATUS t=140720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 141724852950,
+    "end_ns": 141740260581,
+    "text": "STATUS t=141720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 142724831625,
+    "end_ns": 142740239006,
+    "text": "STATUS t=142720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 143724914275,
+    "end_ns": 143740322056,
+    "text": "STATUS t=143720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 144724890450,
+    "end_ns": 144740298306,
+    "text": "STATUS t=144720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 145724867625,
+    "end_ns": 145740274956,
+    "text": "STATUS t=145720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 146724840800,
+    "end_ns": 146740251131,
+    "text": "STATUS t=146720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 147724527450,
+    "end_ns": 147740229306,
+    "text": "STATUS t=147720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 148724895375,
+    "end_ns": 148740305106,
+    "text": "STATUS t=148720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 149724873300,
+    "end_ns": 149740282706,
+    "text": "STATUS t=149720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 150724844700,
+    "end_ns": 150740257681,
+    "text": "STATUS t=150720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 151724532375,
+    "end_ns": 151740236606,
+    "text": "STATUS t=151720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 152724900050,
+    "end_ns": 152740309156,
+    "text": "STATUS t=152720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 153724864700,
+    "end_ns": 153740274206,
+    "text": "STATUS t=153720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 154724835625,
+    "end_ns": 154740249131,
+    "text": "STATUS t=154720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 155724918050,
+    "end_ns": 155740327706,
+    "text": "STATUS t=155720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 156724899700,
+    "end_ns": 156740309631,
+    "text": "STATUS t=156720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 157724877125,
+    "end_ns": 157740287031,
+    "text": "STATUS t=157720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 158724858800,
+    "end_ns": 158740271931,
+    "text": "STATUS t=158720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 159724839700,
+    "end_ns": 159740249606,
+    "text": "STATUS t=159720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 160724788375,
+    "end_ns": 160740235556,
+    "text": "STATUS t=160720 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 161724899800,
+    "end_ns": 161740309581,
+    "text": "STATUS t=161721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 162724862450,
+    "end_ns": 162740276531,
+    "text": "STATUS t=162721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 163724792625,
+    "end_ns": 163740239381,
+    "text": "STATUS t=163721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 164724882525,
+    "end_ns": 164740290231,
+    "text": "STATUS t=164721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 165724829200,
+    "end_ns": 165740238881,
+    "text": "STATUS t=165721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 166724875100,
+    "end_ns": 166740286281,
+    "text": "STATUS t=166721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 167724905525,
+    "end_ns": 167740312781,
+    "text": "STATUS t=167721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 168724836675,
+    "end_ns": 168740244131,
+    "text": "STATUS t=168721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 169724879350,
+    "end_ns": 169740286456,
+    "text": "STATUS t=169721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 170724789775,
+    "end_ns": 170740237106,
+    "text": "STATUS t=170721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 171724874175,
+    "end_ns": 171740281281,
+    "text": "STATUS t=171721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 172724909350,
+    "end_ns": 172740317106,
+    "text": "STATUS t=172721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 173724835775,
+    "end_ns": 173740247106,
+    "text": "STATUS t=173721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 174724872425,
+    "end_ns": 174740279956,
+    "text": "STATUS t=174721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 175724906350,
+    "end_ns": 175740313881,
+    "text": "STATUS t=175721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 176724831775,
+    "end_ns": 176740239281,
+    "text": "STATUS t=176721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 177724870925,
+    "end_ns": 177740281706,
+    "text": "STATUS t=177721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 178724903850,
+    "end_ns": 178740311706,
+    "text": "STATUS t=178721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 179724829275,
+    "end_ns": 179740236056,
+    "text": "STATUS t=179721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 180004899175,
+    "end_ns": 180011505631,
+    "text": "SAVE t_us=179996866 result=OK seq=4 elapsed_us=2777 hal_error=0"
+  },
+  {
+    "start_ns": 180724912675,
+    "end_ns": 180740320581,
+    "text": "STATUS t=180721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 181724879850,
+    "end_ns": 181740291031,
+    "text": "STATUS t=181721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 182724860275,
+    "end_ns": 182740267456,
+    "text": "STATUS t=182721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 183724789925,
+    "end_ns": 183740234031,
+    "text": "STATUS t=183721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 184724899600,
+    "end_ns": 184740307106,
+    "text": "STATUS t=184721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 185724880275,
+    "end_ns": 185740291256,
+    "text": "STATUS t=185721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 186724860925,
+    "end_ns": 186740268706,
+    "text": "STATUS t=186721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 187724843850,
+    "end_ns": 187740251331,
+    "text": "STATUS t=187721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 188724529525,
+    "end_ns": 188740230756,
+    "text": "STATUS t=188721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 189724908175,
+    "end_ns": 189740318631,
+    "text": "STATUS t=189721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 190724893100,
+    "end_ns": 190740301081,
+    "text": "STATUS t=190721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 191724877775,
+    "end_ns": 191740285256,
+    "text": "STATUS t=191721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 192724858925,
+    "end_ns": 192740266406,
+    "text": "STATUS t=192721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 193724840100,
+    "end_ns": 193740250831,
+    "text": "STATUS t=193721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 194724527025,
+    "end_ns": 194740228006,
+    "text": "STATUS t=194721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 195724904425,
+    "end_ns": 195740314906,
+    "text": "STATUS t=195721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 196724882350,
+    "end_ns": 196740292331,
+    "text": "STATUS t=196721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 197724865025,
+    "end_ns": 197740278981,
+    "text": "STATUS t=197721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 198724845175,
+    "end_ns": 198740254906,
+    "text": "STATUS t=198721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 199724529850,
+    "end_ns": 199740233331,
+    "text": "STATUS t=199721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 200724906025,
+    "end_ns": 200740316131,
+    "text": "STATUS t=200721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 201724890175,
+    "end_ns": 201740299981,
+    "text": "STATUS t=201721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 202724869600,
+    "end_ns": 202740279406,
+    "text": "STATUS t=202721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 203724849275,
+    "end_ns": 203740258831,
+    "text": "STATUS t=203721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 204724802675,
+    "end_ns": 204740252581,
+    "text": "STATUS t=204721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 205724538350,
+    "end_ns": 205740241931,
+    "text": "STATUS t=205721 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 206724924025,
+    "end_ns": 206740334256,
+    "text": "STATUS t=206722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 207724915175,
+    "end_ns": 207740325656,
+    "text": "STATUS t=207722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 208724899600,
+    "end_ns": 208740313106,
+    "text": "STATUS t=208722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 209724882025,
+    "end_ns": 209740291281,
+    "text": "STATUS t=209722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 210724853675,
+    "end_ns": 210740263906,
+    "text": "STATUS t=210722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 211724929825,
+    "end_ns": 211740337506,
+    "text": "STATUS t=211722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 212724886000,
+    "end_ns": 212740297131,
+    "text": "STATUS t=212722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 213724832425,
+    "end_ns": 213740241856,
+    "text": "STATUS t=213722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 214724886325,
+    "end_ns": 214740293806,
+    "text": "STATUS t=214722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 215724789775,
+    "end_ns": 215740236381,
+    "text": "STATUS t=215722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 216724879900,
+    "end_ns": 216740291181,
+    "text": "STATUS t=216722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 217724830825,
+    "end_ns": 217740238056,
+    "text": "STATUS t=217722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 218724881750,
+    "end_ns": 218740289056,
+    "text": "STATUS t=218722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 219724932650,
+    "end_ns": 219740339681,
+    "text": "STATUS t=219722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 220724877325,
+    "end_ns": 220740287981,
+    "text": "STATUS t=220722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 221724933000,
+    "end_ns": 221740340431,
+    "text": "STATUS t=221722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 222724883150,
+    "end_ns": 222740290856,
+    "text": "STATUS t=222722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 223724792825,
+    "end_ns": 223740236831,
+    "text": "STATUS t=223722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 224724875750,
+    "end_ns": 224740287031,
+    "text": "STATUS t=224722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 225724913400,
+    "end_ns": 225740320831,
+    "text": "STATUS t=225722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 226724846575,
+    "end_ns": 226740254106,
+    "text": "STATUS t=226722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 227724882750,
+    "end_ns": 227740290831,
+    "text": "STATUS t=227722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 228724837400,
+    "end_ns": 228740244731,
+    "text": "STATUS t=228722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 229724901825,
+    "end_ns": 229740309281,
+    "text": "STATUS t=229722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 230724883000,
+    "end_ns": 230740290531,
+    "text": "STATUS t=230722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 231724870900,
+    "end_ns": 231740281706,
+    "text": "STATUS t=231722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 232724857325,
+    "end_ns": 232740264306,
+    "text": "STATUS t=232722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 233724839000,
+    "end_ns": 233740246806,
+    "text": "STATUS t=233722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 234724535400,
+    "end_ns": 234740236981,
+    "text": "STATUS t=234722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 235724914075,
+    "end_ns": 235740324481,
+    "text": "STATUS t=235722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 236724901750,
+    "end_ns": 236740309381,
+    "text": "STATUS t=236722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 237724890400,
+    "end_ns": 237740298081,
+    "text": "STATUS t=237722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 238724878825,
+    "end_ns": 238740286006,
+    "text": "STATUS t=238722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 239724868250,
+    "end_ns": 239740279231,
+    "text": "STATUS t=239722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 240003629675,
+    "end_ns": 240010236356,
+    "text": "SAVE t_us=239995587 result=OK seq=5 elapsed_us=2777 hal_error=0"
+  },
+  {
+    "start_ns": 240724896900,
+    "end_ns": 240740304781,
+    "text": "STATUS t=240722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 241724884825,
+    "end_ns": 241740291681,
+    "text": "STATUS t=241722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 242724874250,
+    "end_ns": 242740282031,
+    "text": "STATUS t=242722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 243724862150,
+    "end_ns": 243740273231,
+    "text": "STATUS t=243722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 244724849325,
+    "end_ns": 244740256906,
+    "text": "STATUS t=244722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 245724802500,
+    "end_ns": 245740246781,
+    "text": "STATUS t=245722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 246724922150,
+    "end_ns": 246740331906,
+    "text": "STATUS t=246722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 247724909575,
+    "end_ns": 247740323106,
+    "text": "STATUS t=247722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 248724891750,
+    "end_ns": 248740301031,
+    "text": "STATUS t=248722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 249724875650,
+    "end_ns": 249740285531,
+    "text": "STATUS t=249722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 250724859075,
+    "end_ns": 250740268956,
+    "text": "STATUS t=250722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 251724842750,
+    "end_ns": 251740255856,
+    "text": "STATUS t=251722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 252724798150,
+    "end_ns": 252740244556,
+    "text": "STATUS t=252722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 253724532825,
+    "end_ns": 253740235906,
+    "text": "STATUS t=253722 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 254724917000,
+    "end_ns": 254740327206,
+    "text": "STATUS t=254723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 255724911150,
+    "end_ns": 255740324631,
+    "text": "STATUS t=255723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 256724902075,
+    "end_ns": 256740311856,
+    "text": "STATUS t=256723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 257724883500,
+    "end_ns": 257740293306,
+    "text": "STATUS t=257723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 258724853900,
+    "end_ns": 258740267131,
+    "text": "STATUS t=258723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 259724920550,
+    "end_ns": 259740327231,
+    "text": "STATUS t=259723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 260724868725,
+    "end_ns": 260740275856,
+    "text": "STATUS t=260723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 261724913150,
+    "end_ns": 261740320631,
+    "text": "STATUS t=261723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 262724849550,
+    "end_ns": 262740260706,
+    "text": "STATUS t=262723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 263724897725,
+    "end_ns": 263740305306,
+    "text": "STATUS t=263723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 264724798650,
+    "end_ns": 264740243331,
+    "text": "STATUS t=264723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 265724886050,
+    "end_ns": 265740293106,
+    "text": "STATUS t=265723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 266724796725,
+    "end_ns": 266740244556,
+    "text": "STATUS t=266723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 267724881650,
+    "end_ns": 267740288531,
+    "text": "STATUS t=267723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 268724800050,
+    "end_ns": 268740244381,
+    "text": "STATUS t=268723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 269724881725,
+    "end_ns": 269740288906,
+    "text": "STATUS t=269723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 270724936900,
+    "end_ns": 270740347206,
+    "text": "STATUS t=270723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 271724882550,
+    "end_ns": 271740289781,
+    "text": "STATUS t=271723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 272724793225,
+    "end_ns": 272740237981,
+    "text": "STATUS t=272723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 273724880900,
+    "end_ns": 273740288456,
+    "text": "STATUS t=273723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 274724540325,
+    "end_ns": 274740247331,
+    "text": "STATUS t=274723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 275724884975,
+    "end_ns": 275740292081,
+    "text": "STATUS t=275723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 276724539400,
+    "end_ns": 276740240031,
+    "text": "STATUS t=276723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 277724911300,
+    "end_ns": 277740318606,
+    "text": "STATUS t=277723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 278724899225,
+    "end_ns": 278740310031,
+    "text": "STATUS t=278723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 279724891400,
+    "end_ns": 279740298956,
+    "text": "STATUS t=279723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 280724881300,
+    "end_ns": 280740289056,
+    "text": "STATUS t=280723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 281724867475,
+    "end_ns": 281740274456,
+    "text": "STATUS t=281723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 282724860900,
+    "end_ns": 282740272131,
+    "text": "STATUS t=282723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 283724853050,
+    "end_ns": 283740260631,
+    "text": "STATUS t=283723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 284724848975,
+    "end_ns": 284740256281,
+    "text": "STATUS t=284723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 285724806400,
+    "end_ns": 285740250831,
+    "text": "STATUS t=285723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 286724545300,
+    "end_ns": 286740246531,
+    "text": "STATUS t=286723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 287724539725,
+    "end_ns": 287740241381,
+    "text": "STATUS t=287723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 288724927900,
+    "end_ns": 288740335206,
+    "text": "STATUS t=288723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 289724919550,
+    "end_ns": 289740330356,
+    "text": "STATUS t=289723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 290724915975,
+    "end_ns": 290740323606,
+    "text": "STATUS t=290723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 291724910150,
+    "end_ns": 291740320356,
+    "text": "STATUS t=291723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 292724904050,
+    "end_ns": 292740313806,
+    "text": "STATUS t=292723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 293724891975,
+    "end_ns": 293740304981,
+    "text": "STATUS t=293723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 294724880900,
+    "end_ns": 294740291156,
+    "text": "STATUS t=294723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 295724874050,
+    "end_ns": 295740283831,
+    "text": "STATUS t=295723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 296724858725,
+    "end_ns": 296740268731,
+    "text": "STATUS t=296723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 297724843650,
+    "end_ns": 297740256406,
+    "text": "STATUS t=297723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 298724932800,
+    "end_ns": 298740342231,
+    "text": "STATUS t=298723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 299724924475,
+    "end_ns": 299740334356,
+    "text": "STATUS t=299723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 300002360175,
+    "end_ns": 300008967331,
+    "text": "SAVE t_us=299994312 result=OK seq=6 elapsed_us=2780 hal_error=0"
+  },
+  {
+    "start_ns": 300724866150,
+    "end_ns": 300740276481,
+    "text": "STATUS t=300723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 301724865550,
+    "end_ns": 301740278981,
+    "text": "STATUS t=301723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 302724859725,
+    "end_ns": 302740269856,
+    "text": "STATUS t=302723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 303724859400,
+    "end_ns": 303740269156,
+    "text": "STATUS t=303723 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 304724851800,
+    "end_ns": 304740261606,
+    "text": "STATUS t=304724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 305724850225,
+    "end_ns": 305740263681,
+    "text": "STATUS t=305724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 306724945875,
+    "end_ns": 306740353281,
+    "text": "STATUS t=306724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 307724912775,
+    "end_ns": 307740320431,
+    "text": "STATUS t=307724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 308724854725,
+    "end_ns": 308740264906,
+    "text": "STATUS t=308724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 309724909625,
+    "end_ns": 309740320856,
+    "text": "STATUS t=309724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 310724851525,
+    "end_ns": 310740259181,
+    "text": "STATUS t=310724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 311724897950,
+    "end_ns": 311740305306,
+    "text": "STATUS t=311724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 312724842125,
+    "end_ns": 312740250106,
+    "text": "STATUS t=312724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 313724885775,
+    "end_ns": 313740292831,
+    "text": "STATUS t=313724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 314724799200,
+    "end_ns": 314740243556,
+    "text": "STATUS t=314724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 315724887875,
+    "end_ns": 315740295506,
+    "text": "STATUS t=315724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 316724941275,
+    "end_ns": 316740352006,
+    "text": "STATUS t=316724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 317724883200,
+    "end_ns": 317740290381,
+    "text": "STATUS t=317724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 318724795625,
+    "end_ns": 318740240006,
+    "text": "STATUS t=318724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 319724886275,
+    "end_ns": 319740293756,
+    "text": "STATUS t=319724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 320724537475,
+    "end_ns": 320740243706,
+    "text": "STATUS t=320724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 321724885125,
+    "end_ns": 321740292756,
+    "text": "STATUS t=321724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 322724536800,
+    "end_ns": 322740240281,
+    "text": "STATUS t=322724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 323724883200,
+    "end_ns": 323740291056,
+    "text": "STATUS t=323724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 324724838625,
+    "end_ns": 324740249781,
+    "text": "STATUS t=324724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 325724910275,
+    "end_ns": 325740318331,
+    "text": "STATUS t=325724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 326724891700,
+    "end_ns": 326740299006,
+    "text": "STATUS t=326724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 327724875125,
+    "end_ns": 327740282406,
+    "text": "STATUS t=327724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 328724865525,
+    "end_ns": 328740277106,
+    "text": "STATUS t=328724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 329724853950,
+    "end_ns": 329740261206,
+    "text": "STATUS t=329724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 330724844125,
+    "end_ns": 330740251856,
+    "text": "STATUS t=330724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 331724535550,
+    "end_ns": 331740236556,
+    "text": "STATUS t=331724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 332724923700,
+    "end_ns": 332740334406,
+    "text": "STATUS t=332724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 333724916125,
+    "end_ns": 333740323856,
+    "text": "STATUS t=333724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 334724906300,
+    "end_ns": 334740314006,
+    "text": "STATUS t=334724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 335724896950,
+    "end_ns": 335740304206,
+    "text": "STATUS t=335724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 336724885875,
+    "end_ns": 336740295956,
+    "text": "STATUS t=336724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 337724878300,
+    "end_ns": 337740285656,
+    "text": "STATUS t=337724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 338724867950,
+    "end_ns": 338740275581,
+    "text": "STATUS t=338724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 339724857625,
+    "end_ns": 339740265431,
+    "text": "STATUS t=339724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 340724848800,
+    "end_ns": 340740260106,
+    "text": "STATUS t=340724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 341724801950,
+    "end_ns": 341740246256,
+    "text": "STATUS t=341724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 342724537125,
+    "end_ns": 342740237756,
+    "text": "STATUS t=342724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 343724918050,
+    "end_ns": 343740330906,
+    "text": "STATUS t=343724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 344724909200,
+    "end_ns": 344740319506,
+    "text": "STATUS t=344724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 345724888125,
+    "end_ns": 345740298431,
+    "text": "STATUS t=345724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 346724872050,
+    "end_ns": 346740281681,
+    "text": "STATUS t=346724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 347724864200,
+    "end_ns": 347740277381,
+    "text": "STATUS t=347724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 348724862625,
+    "end_ns": 348740273231,
+    "text": "STATUS t=348724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 349724858050,
+    "end_ns": 349740267406,
+    "text": "STATUS t=349724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 350724848950,
+    "end_ns": 350740258381,
+    "text": "STATUS t=350724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 351724844875,
+    "end_ns": 351740258556,
+    "text": "STATUS t=351724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 352724838050,
+    "end_ns": 352740247806,
+    "text": "STATUS t=352724 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 353724922950,
+    "end_ns": 353740332381,
+    "text": "STATUS t=353725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 354724894375,
+    "end_ns": 354740304056,
+    "text": "STATUS t=354725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 355724866550,
+    "end_ns": 355740280206,
+    "text": "STATUS t=355725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 356724918925,
+    "end_ns": 356740326131,
+    "text": "STATUS t=356725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 357724863100,
+    "end_ns": 357740270506,
+    "text": "STATUS t=357725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 358724911525,
+    "end_ns": 358740318856,
+    "text": "STATUS t=358725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 359724847925,
+    "end_ns": 359740259731,
+    "text": "STATUS t=359725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 360001108675,
+    "end_ns": 360007752831,
+    "text": "SAVE t_us=359993063 result=OK seq=7 elapsed_us=2778 hal_error=0"
+  },
+  {
+    "start_ns": 360724798600,
+    "end_ns": 360740243031,
+    "text": "STATUS t=360725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 361724884525,
+    "end_ns": 361740292556,
+    "text": "STATUS t=361725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 362724839175,
+    "end_ns": 362740247031,
+    "text": "STATUS t=362725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 363724884600,
+    "end_ns": 363740295481,
+    "text": "STATUS t=363725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 364724796275,
+    "end_ns": 364740240781,
+    "text": "STATUS t=364725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 365724884175,
+    "end_ns": 365740291606,
+    "text": "STATUS t=365725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 366724795850,
+    "end_ns": 366740240231,
+    "text": "STATUS t=366725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 367724884525,
+    "end_ns": 367740296206,
+    "text": "STATUS t=367725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 368724835675,
+    "end_ns": 368740242956,
+    "text": "STATUS t=368725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 369724890350,
+    "end_ns": 369740298006,
+    "text": "STATUS t=369725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 370724537800,
+    "end_ns": 370740241256,
+    "text": "STATUS t=370725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 371724881175,
+    "end_ns": 371740288281,
+    "text": "STATUS t=371725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 372724839850,
+    "end_ns": 372740247181,
+    "text": "STATUS t=372725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 373724907775,
+    "end_ns": 373740314556,
+    "text": "STATUS t=373725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 374724887925,
+    "end_ns": 374740298981,
+    "text": "STATUS t=374725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 375724879100,
+    "end_ns": 375740286331,
+    "text": "STATUS t=375725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 376724867275,
+    "end_ns": 376740274831,
+    "text": "STATUS t=376725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 377724859675,
+    "end_ns": 377740267431,
+    "text": "STATUS t=377725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 378724847850,
+    "end_ns": 378740259131,
+    "text": "STATUS t=378725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 379724801025,
+    "end_ns": 379740245281,
+    "text": "STATUS t=379725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  },
+  {
+    "start_ns": 380724935175,
+    "end_ns": 380740342931,
+    "text": "STATUS t=380725 mode=idle pir=0 pir_valid=1 raw=1001 avg=1001.0 light_valid=1 dark=0 angle=0.000 imu_valid=1 norm_mg=1000 need_light=0 tilt=0 fault=0"
+  }
+]
